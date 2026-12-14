@@ -1,0 +1,514 @@
+/* ==========================================================================
+   ReWear – Interactive Digital Fashion Runway (Section 2)
+   3-Part Layout: Collection Info | Multi-Depth Runway | Synchronized Products
+   ========================================================================== */
+
+.rw-runway-section {
+  position: relative;
+  background-color: var(--rw-bg-secondary);
+  padding-block: var(--rw-section-py);
+  overflow: clip;
+}
+
+/* --------------------------------------------------------------------------
+   A. Editorial Category Selectors
+   -------------------------------------------------------------------------- */
+.rw-cat-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.rw-cat-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.45rem 1.15rem 0.45rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--rw-border-subtle);
+  background: var(--rw-bg-primary);
+  color: var(--rw-text-heading);
+  cursor: pointer;
+  transition: transform 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+[dir="rtl"] .rw-cat-tab {
+  padding: 0.45rem 0.45rem 0.45rem 1.15rem;
+}
+
+.rw-cat-tab__thumb {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1.5px solid var(--rw-border-subtle);
+}
+
+.rw-cat-tab__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.rw-cat-tab__name {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.rw-cat-tab:hover {
+  transform: translateY(-2px);
+  border-color: var(--rw-sage);
+}
+
+.rw-cat-tab.is-active {
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  border-color: var(--rw-olive);
+  box-shadow: 0 10px 24px rgba(61, 73, 57, 0.2);
+}
+
+[data-theme="dark"] .rw-cat-tab.is-active {
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+  border-color: var(--rw-pista);
+}
+
+/* --------------------------------------------------------------------------
+   B. 3-Part Runway Composition
+   -------------------------------------------------------------------------- */
+.rw-runway-shell {
+  background: linear-gradient(180deg, var(--rw-bg-elevated) 0%, var(--rw-bg-primary) 100%);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 36px;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  box-shadow: var(--rw-shadow-soft);
+}
+
+.rw-runway-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr 290px;
+  gap: 1.5rem;
+  align-items: center;
+  min-height: 560px;
+}
+
+/* Left Side: Collection Info & Look Controls */
+.rw-runway-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  min-height: 480px;
+  padding-block: 0.75rem;
+}
+
+.rw-runway-season {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--rw-accent-primary);
+  margin-bottom: 0.45rem;
+  display: block;
+}
+
+.rw-runway-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.3vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 0.85rem;
+}
+
+.rw-runway-desc {
+  font-size: 0.92rem;
+  color: var(--rw-text-muted);
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+}
+
+.rw-look-counter-box {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rw-border-subtle);
+}
+
+.rw-look-number {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--rw-text-heading);
+  margin-bottom: 0.2rem;
+}
+
+.rw-look-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--rw-accent-primary);
+  margin-bottom: 0.35rem;
+}
+
+.rw-look-note {
+  font-size: 0.84rem;
+  color: var(--rw-text-muted);
+  margin-bottom: 1.15rem;
+}
+
+.rw-runway-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rw-runway-ctrl-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--rw-border-strong);
+  background: var(--rw-bg-primary);
+  color: var(--rw-text-heading);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.rw-runway-ctrl-btn:hover {
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  border-color: var(--rw-olive);
+  transform: translateY(-1px);
+}
+
+[data-theme="dark"] .rw-runway-ctrl-btn:hover {
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+}
+
+[dir="rtl"] .rw-runway-ctrl-btn--arrow i {
+  transform: scaleX(-1);
+}
+
+.rw-runway-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.rw-runway-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  padding: 0;
+  background-color: var(--rw-border-strong);
+  cursor: pointer;
+  transition: width 0.35s ease, background-color 0.35s ease;
+}
+
+.rw-runway-dot.is-active {
+  width: 24px;
+  background-color: var(--rw-accent-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Center: Multi-Depth Full-Body Runway Stage
+   -------------------------------------------------------------------------- */
+.rw-runway-stage {
+  position: relative;
+  height: 540px;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 28px;
+  background: radial-gradient(ellipse at 58% 85%, rgba(220, 205, 184, 0.35), transparent 70%);
+}
+
+.rw-runway-model {
+  position: absolute;
+  bottom: 0;
+  width: min(58%, 310px);
+  height: 92%;
+  border-radius: 180px 180px 18px 18px;
+  overflow: hidden;
+  box-shadow: 0 22px 48px rgba(40, 48, 38, 0.16);
+  border: 3px solid var(--rw-bg-elevated);
+  background-color: var(--rw-beige);
+  transform-origin: bottom center;
+  transition:
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.75s ease,
+    filter 0.75s ease;
+  will-change: transform, opacity, filter;
+}
+
+.rw-runway-model img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 12%;
+  display: block;
+}
+
+/* Depth States (LTR Diagonal Receding Runway) */
+.rw-runway-model[data-depth="0"] {
+  transform: translate3d(20%, 0, 0) scale(1);
+  opacity: 1;
+  filter: blur(0px);
+  z-index: 30;
+}
+
+.rw-runway-model[data-depth="1"] {
+  transform: translate3d(-22%, -20px, 0) scale(0.76);
+  opacity: 0.78;
+  filter: blur(1.4px);
+  z-index: 20;
+  cursor: pointer;
+}
+
+.rw-runway-model[data-depth="2"] {
+  transform: translate3d(-52%, -36px, 0) scale(0.58);
+  opacity: 0.48;
+  filter: blur(2.6px);
+  z-index: 10;
+  cursor: pointer;
+}
+
+.rw-runway-model[data-depth="3"] {
+  transform: translate3d(-74%, -48px, 0) scale(0.44);
+  opacity: 0.22;
+  filter: blur(3.8px);
+  z-index: 5;
+}
+
+.rw-runway-model[data-depth="prev"] {
+  transform: translate3d(48%, 14px, 0) scale(1.06);
+  opacity: 0;
+  filter: blur(4px);
+  z-index: 35;
+  pointer-events: none;
+}
+
+.rw-runway-model[data-depth="hidden"] {
+  transform: translate3d(-85%, -56px, 0) scale(0.36);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* RTL Mirroring for Runway Depth */
+[dir="rtl"] .rw-runway-model[data-depth="0"] {
+  transform: translate3d(-20%, 0, 0) scale(1);
+}
+[dir="rtl"] .rw-runway-model[data-depth="1"] {
+  transform: translate3d(22%, -20px, 0) scale(0.76);
+}
+[dir="rtl"] .rw-runway-model[data-depth="2"] {
+  transform: translate3d(52%, -36px, 0) scale(0.58);
+}
+[dir="rtl"] .rw-runway-model[data-depth="3"] {
+  transform: translate3d(74%, -48px, 0) scale(0.44);
+}
+[dir="rtl"] .rw-runway-model[data-depth="prev"] {
+  transform: translate3d(-48%, 14px, 0) scale(1.06);
+}
+
+/* --------------------------------------------------------------------------
+   Right Side: Synchronized Product Showcase
+   -------------------------------------------------------------------------- */
+.rw-runway-products {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.rw-runway-products__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rw-text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.rw-runway-item {
+  position: relative;
+  background: var(--rw-bg-primary);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 20px;
+  padding: 0.9rem;
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 0.85rem;
+  align-items: center;
+  box-shadow: var(--rw-shadow-card);
+  animation: rwProductSyncIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes rwProductSyncIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rw-runway-item__img {
+  width: 76px;
+  height: 92px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--rw-bg-elevated);
+}
+
+.rw-runway-item__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.rw-runway-item__name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--rw-text-heading);
+  margin-bottom: 0.2rem;
+  padding-inline-end: 1.75rem;
+}
+
+.rw-runway-item__price {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--rw-accent-primary);
+}
+
+.rw-runway-item__actions {
+  position: absolute;
+  top: 0.7rem;
+  inset-inline-end: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.rw-mini-icon-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--rw-border-subtle);
+  background: var(--rw-bg-elevated);
+  color: var(--rw-text-heading);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.rw-mini-icon-btn:hover,
+.rw-mini-icon-btn.is-liked {
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  border-color: var(--rw-olive);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Runway
+   -------------------------------------------------------------------------- */
+@media (max-width: 1199.98px) {
+  .rw-runway-grid {
+    grid-template-columns: 240px 1fr 255px;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .rw-runway-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .rw-runway-info {
+    min-height: auto;
+    text-align: center;
+    align-items: center;
+  }
+
+  .rw-look-counter-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .rw-runway-stage {
+    height: 440px;
+  }
+
+  .rw-runway-model {
+    width: min(62%, 270px);
+  }
+
+  .rw-runway-products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rw-runway-products__label {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rw-cat-tabs {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    scrollbar-width: thin;
+  }
+
+  .rw-runway-shell {
+    padding: 1.15rem;
+    border-radius: 26px;
+  }
+
+  .rw-runway-stage {
+    height: 360px;
+  }
+
+  .rw-runway-model {
+    width: 68%;
+  }
+
+  .rw-runway-products {
+    grid-template-columns: 1fr;
+  }
+
+  .rw-runway-products__label {
+    grid-column: span 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rw-runway-model,
+  .rw-runway-item {
+    transition: none !important;
+    animation: none !important;
+  }
+}

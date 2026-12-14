@@ -1,0 +1,340 @@
+/* ==========================================================================
+   ReWear – Collection Page Styles (Hero, Browsable Marketplace, Hotspots)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   SECTION 1: EDITORIAL COLLECTION HERO
+   -------------------------------------------------------------------------- */
+.rw-col-hero {
+  position: relative;
+  padding-top: clamp(6.75rem, 11vw, 9rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+  background-color: var(--rw-bg-primary);
+  overflow: clip;
+}
+
+.rw-col-hero__title {
+  font-size: clamp(2.4rem, 5vw, 4.35rem);
+  font-weight: 600;
+  line-height: 1.07;
+  margin-bottom: 1.25rem;
+}
+
+.rw-col-hero__title em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--rw-accent-primary);
+}
+
+.rw-col-hero__frame {
+  position: relative;
+  border-radius: 210px 28px 140px 28px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  max-width: 480px;
+  margin-inline-start: auto;
+  box-shadow: var(--rw-shadow-soft);
+  border: 6px solid var(--rw-bg-elevated);
+  background-color: var(--rw-beige);
+}
+
+[dir="rtl"] .rw-col-hero__frame {
+  border-radius: 28px 210px 28px 140px;
+}
+
+.rw-col-hero__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.rw-col-hero__badge {
+  position: absolute;
+  bottom: 24px;
+  inset-inline-start: 0;
+  background: var(--rw-glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 16px;
+  padding: 0.8rem 1.15rem;
+  box-shadow: var(--rw-shadow-card);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rw-text-heading);
+  z-index: 3;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 3: MAIN CLOTHING COLLECTION (Filter Bar + Grid/List Cards)
+   -------------------------------------------------------------------------- */
+.rw-filter-bar {
+  background: var(--rw-bg-elevated);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 26px;
+  padding: 1.25rem 1.35rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--rw-shadow-card);
+}
+
+.rw-filter-control {
+  background-color: var(--rw-bg-primary);
+  color: var(--rw-text-primary);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 999px;
+  min-height: 42px;
+  font-size: 0.88rem;
+  padding-inline: 1rem;
+}
+
+.rw-filter-control:focus {
+  border-color: var(--rw-sage);
+  box-shadow: 0 0 0 3px rgba(113, 134, 106, 0.16);
+  background-color: var(--rw-bg-primary);
+  color: var(--rw-text-primary);
+}
+
+.rw-view-toggle {
+  display: inline-flex;
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--rw-bg-primary);
+}
+
+.rw-view-btn {
+  border: none;
+  background: transparent;
+  color: var(--rw-text-muted);
+  padding: 0.45rem 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.rw-view-btn.is-active {
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+}
+
+[data-theme="dark"] .rw-view-btn.is-active {
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+}
+
+/* Product Cards (Editorial Rhythm) */
+.rw-col-card {
+  background: var(--rw-bg-elevated);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 26px;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--rw-shadow-card);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+}
+
+.rw-col-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--rw-shadow-soft);
+}
+
+.rw-col-card__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background-color: var(--rw-bg-secondary);
+}
+
+.rw-col-card__img-main {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-col-card:hover .rw-col-card__img-main {
+  transform: scale(1.06);
+}
+
+.rw-col-card__badges {
+  position: absolute;
+  top: 0.9rem;
+  inset-inline-start: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  z-index: 2;
+}
+
+.rw-badge-pill {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--rw-glass-bg);
+  backdrop-filter: blur(8px);
+  color: var(--rw-text-heading);
+  border: 1px solid var(--rw-border-subtle);
+}
+
+.rw-badge-pill--rent {
+  background: rgba(184, 203, 165, 0.9);
+  color: var(--rw-olive);
+}
+
+.rw-col-card__wish {
+  position: absolute;
+  top: 0.9rem;
+  inset-inline-end: 0.9rem;
+  z-index: 2;
+}
+
+.rw-col-card__body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.rw-col-card__meta {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rw-accent-primary);
+  margin-bottom: 0.3rem;
+}
+
+.rw-col-card__title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.rw-col-card__sizes {
+  font-size: 0.82rem;
+  color: var(--rw-text-muted);
+  margin-bottom: 0.9rem;
+}
+
+.rw-col-card__prices {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--rw-border-subtle);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+/* List View Mode */
+.rw-col-grid.is-list .rw-col-item {
+  width: 100%;
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+.rw-col-grid.is-list .rw-col-card {
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.rw-col-grid.is-list .rw-col-card__media {
+  width: 240px;
+  flex-shrink: 0;
+  aspect-ratio: 3 / 4;
+}
+
+@media (max-width: 767.98px) {
+  .rw-col-grid.is-list .rw-col-card {
+    flex-direction: column;
+  }
+
+  .rw-col-grid.is-list .rw-col-card__media {
+    width: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 5: COLLECTION EXPERIENCE – INTERACTIVE GARMENT HOTSPOTS
+   -------------------------------------------------------------------------- */
+.rw-hotspot-stage {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  max-width: 480px;
+  margin-inline: auto;
+  box-shadow: var(--rw-shadow-soft);
+  background-color: var(--rw-bg-secondary);
+}
+
+.rw-hotspot-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.rw-hotspot-pin {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid var(--rw-cream);
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  display: grid;
+  place-items: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  transform: translate(-50%, -50%);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  z-index: 3;
+}
+
+.rw-hotspot-pin:hover,
+.rw-hotspot-pin.is-active {
+  transform: translate(-50%, -50%) scale(1.18);
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+}
+
+.rw-hotspot-detail-card {
+  background: var(--rw-bg-elevated);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 26px;
+  padding: 1.75rem;
+  box-shadow: var(--rw-shadow-card);
+}
+
+.rw-detail-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.rw-detail-thumb {
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--rw-border-subtle);
+}
+
+.rw-detail-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

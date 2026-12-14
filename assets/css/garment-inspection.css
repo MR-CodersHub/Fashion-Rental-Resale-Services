@@ -1,0 +1,200 @@
+/* ==========================================================================
+   ReWear – Second-Life Studio & Interactive Garment Inspection
+   ========================================================================== */
+
+/* Section 3: Interactive Second-Life Studio */
+.rw-studio-section {
+  position: relative;
+  background-color: var(--rw-bg-secondary);
+  padding-block: var(--rw-section-py);
+  overflow: clip;
+}
+
+.rw-studio-shell {
+  background: linear-gradient(180deg, var(--rw-bg-elevated) 0%, var(--rw-bg-primary) 100%);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 36px;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  box-shadow: var(--rw-shadow-soft);
+}
+
+.rw-studio-grid {
+  display: grid;
+  grid-template-columns: 270px 1fr 310px;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.rw-studio-story-card {
+  padding: 1rem 0;
+}
+
+.rw-studio-center {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rw-studio-garment-stage {
+  position: relative;
+  width: min(100%, 380px);
+  aspect-ratio: 3 / 4;
+  border-radius: 28px;
+  background-color: var(--rw-bg-secondary);
+  border: 1px solid var(--rw-border-subtle);
+  overflow: hidden;
+  box-shadow: var(--rw-shadow-card);
+}
+
+.rw-studio-garment-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 1.25rem;
+  transition: opacity 0.4s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-studio-garment-stage.is-switching img {
+  opacity: 0.25;
+  transform: scale(0.96);
+}
+
+/* Garment Detail Lens Pins */
+.rw-lens-pin {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid var(--rw-cream);
+  background: var(--rw-olive);
+  color: var(--rw-cream);
+  display: grid;
+  place-items: center;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  z-index: 4;
+}
+
+.rw-lens-pin:hover,
+.rw-lens-pin.is-active {
+  transform: translate(-50%, -50%) scale(1.18);
+  background: var(--rw-pista);
+  color: var(--rw-olive);
+}
+
+/* Lens Magnification Box */
+.rw-lens-box {
+  margin-top: 1rem;
+  padding: 0.85rem;
+  border-radius: 18px;
+  background: var(--rw-bg-primary);
+  border: 1px solid var(--rw-border-subtle);
+  display: flex;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+.rw-lens-box__zoom {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1.5px solid var(--rw-sage);
+  background: var(--rw-bg-secondary);
+}
+
+.rw-lens-box__zoom img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.45);
+}
+
+/* Right: Verified Condition & Resale Pricing */
+.rw-studio-condition-panel {
+  background: var(--rw-bg-primary);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 26px;
+  padding: 1.4rem;
+  box-shadow: var(--rw-shadow-card);
+}
+
+/* Bottom Studio Selector */
+.rw-studio-selector {
+  display: flex;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rw-border-subtle);
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+}
+
+/* Section 5: Interactive Garment Inspection */
+.rw-inspect-stage {
+  position: relative;
+  border-radius: 32px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  max-width: 460px;
+  margin-inline: auto;
+  background: var(--rw-bg-secondary);
+  box-shadow: var(--rw-shadow-soft);
+}
+
+.rw-inspect-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 1.5rem;
+}
+
+.rw-inspect-closeup {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--rw-bg-secondary);
+  margin-bottom: 1rem;
+}
+
+.rw-inspect-closeup img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.35s ease;
+}
+
+@media (max-width: 1199.98px) {
+  .rw-studio-grid {
+    grid-template-columns: 230px 1fr 275px;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .rw-studio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rw-studio-story-card {
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rw-studio-shell {
+    padding: 1.15rem;
+    border-radius: 26px;
+  }
+
+  .rw-studio-selector {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,487 @@
+/* ==========================================================================
+   ReWear – Reusable Editorial Navbar Styles
+   ========================================================================== */
+
+.rw-navbar-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  padding: 0.9rem 1.25rem;
+  transition: padding 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.rw-navbar-wrap.is-scrolled {
+  padding: 0.55rem 1.25rem;
+}
+
+.rw-navbar {
+  pointer-events: auto;
+  max-width: 1340px;
+  margin-inline: auto;
+  background: rgba(246, 240, 229, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 999px;
+  padding: 0.55rem 0.75rem 0.55rem 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: 0 8px 30px rgba(61, 73, 57, 0.06);
+  transition: background-color 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+[dir="rtl"] .rw-navbar {
+  padding: 0.55rem 1.35rem 0.55rem 0.75rem;
+}
+
+[data-theme="dark"] .rw-navbar {
+  background: rgba(31, 37, 29, 0.78);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.3);
+}
+
+.rw-navbar-wrap.is-scrolled .rw-navbar {
+  background: var(--rw-glass-bg);
+  box-shadow: 0 14px 38px rgba(61, 73, 57, 0.12);
+}
+
+/* Brand Logo */
+.rw-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-display);
+  font-size: 1.48rem;
+  font-weight: 700;
+  color: var(--rw-text-heading);
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.rw-brand__mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--rw-olive);
+  color: var(--rw-cream);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
+}
+
+.rw-brand__logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+[data-theme="dark"] .rw-brand__mark {
+  background: var(--rw-pista);
+  color: var(--rw-olive);
+}
+
+.rw-brand:hover .rw-brand__mark {
+  transform: rotate(-10deg) scale(1.05);
+}
+
+/* Desktop Navigation Links */
+.rw-nav-links {
+  display: none;
+  align-items: center;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (min-width: 1140px) {
+  .rw-nav-links {
+    display: flex;
+  }
+}
+
+.rw-nav-link {
+  position: relative;
+  display: inline-block;
+  padding: 0.45rem 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--rw-text-primary);
+  border-radius: 999px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.rw-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--rw-accent-primary);
+  transform: translateX(-50%);
+  transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-nav-link:hover {
+  color: var(--rw-text-heading);
+}
+
+.rw-nav-link:hover::after,
+.rw-nav-link.is-active::after {
+  width: 22px;
+}
+
+.rw-nav-link.is-active {
+  font-weight: 600;
+  color: var(--rw-text-heading);
+  background-color: rgba(184, 203, 165, 0.24);
+}
+
+/* Utility Controls (Theme, RTL, CTA, Mobile Toggle) */
+.rw-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.rw-icon-toggle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--rw-border-subtle);
+  background: var(--rw-bg-elevated);
+  color: var(--rw-text-heading);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.rw-icon-toggle:hover {
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+  border-color: var(--rw-pista);
+  transform: translateY(-1px);
+}
+
+.rw-cart-btn {
+  position: relative;
+}
+
+.rw-cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  border: 2px solid var(--rw-bg-elevated);
+  font-family: var(--font-body);
+  font-size: 0.64rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+
+[dir="rtl"] .rw-cart-badge {
+  right: auto;
+  left: -4px;
+}
+
+[data-theme="dark"] .rw-cart-badge {
+  background-color: var(--rw-pista);
+  color: #1f251d;
+}
+
+.rw-cart-badge.is-empty {
+  opacity: 0;
+  transform: scale(0.5);
+}
+
+.rw-cart-badge.is-pop {
+  animation: rwCartPop 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes rwCartPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.32); }
+  100% { transform: scale(1); }
+}
+
+.rw-dir-toggle {
+  width: auto;
+  padding-inline: 0.72rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+}
+
+/* Profile Dropdown */
+.rw-profile-dropdown {
+  position: relative;
+  display: none;
+}
+
+.rw-profile-btn {
+  min-height: 40px;
+  padding: 0.35rem 0.95rem;
+  font-size: 0.84rem;
+  gap: 0.45rem;
+}
+
+.rw-profile-btn__chev {
+  font-size: 0.72rem;
+  transition: transform 0.25s ease;
+}
+
+.rw-profile-dropdown.is-open .rw-profile-btn__chev {
+  transform: rotate(180deg);
+}
+
+.rw-profile-menu {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  min-width: 195px;
+  padding: 0.45rem;
+  border-radius: 1.15rem;
+  background: var(--rw-bg-elevated);
+  border: 1px solid var(--rw-border-subtle);
+  box-shadow: var(--rw-shadow-soft);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: opacity 0.25s ease, transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.25s ease;
+  z-index: 120;
+}
+
+[dir="rtl"] .rw-profile-menu {
+  right: auto;
+  left: 0;
+}
+
+.rw-profile-dropdown.is-open .rw-profile-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.rw-profile-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.62rem 0.85rem;
+  border-radius: 0.8rem;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--rw-text-heading);
+  text-decoration: none;
+  transition: background-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.rw-profile-menu__item:hover {
+  background: rgba(184, 203, 165, 0.32);
+  color: var(--rw-olive);
+  transform: translateX(2px);
+}
+
+[data-theme="dark"] .rw-profile-menu__item:hover {
+  background: rgba(184, 203, 165, 0.2);
+  color: var(--rw-pista);
+}
+
+.rw-profile-menu__item--admin {
+  margin-top: 0.2rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--rw-border-subtle);
+}
+
+.rw-mobile-profile-group {
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rw-border-subtle);
+}
+
+.rw-mobile-profile-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rw-text-muted);
+  margin-bottom: 0.65rem;
+}
+
+@media (min-width: 768px) {
+  .rw-profile-dropdown {
+    display: inline-block;
+  }
+}
+
+/* Mobile Hamburger Button */
+.rw-menu-btn {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--rw-border-subtle);
+  background: var(--rw-olive);
+  color: var(--rw-cream);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+[data-theme="dark"] .rw-menu-btn {
+  background: var(--rw-pista);
+  color: var(--rw-olive);
+}
+
+.rw-menu-btn__line {
+  width: 18px;
+  height: 1.8px;
+  background-color: currentColor;
+  border-radius: 2px;
+  transition: transform 0.35s ease, opacity 0.25s ease;
+}
+
+.rw-menu-btn[aria-expanded="true"] .rw-menu-btn__line:nth-child(1) {
+  transform: translateY(6.8px) rotate(45deg);
+}
+
+.rw-menu-btn[aria-expanded="true"] .rw-menu-btn__line:nth-child(2) {
+  opacity: 0;
+}
+
+.rw-menu-btn[aria-expanded="true"] .rw-menu-btn__line:nth-child(3) {
+  transform: translateY(-6.8px) rotate(-45deg);
+}
+
+@media (min-width: 1140px) {
+  .rw-menu-btn {
+    display: none;
+  }
+}
+
+/* Animated Mobile Drawer */
+.rw-mobile-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 1040;
+  background: rgba(40, 48, 38, 0.45);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.rw-mobile-drawer.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.rw-mobile-drawer__panel {
+  position: absolute;
+  top: 5.1rem;
+  left: 1rem;
+  right: 1rem;
+  max-width: 520px;
+  max-height: calc(100vh - 6.25rem);
+  max-height: calc(100dvh - 6.25rem);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  margin-inline: auto;
+  background: var(--rw-bg-primary);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 28px;
+  padding: 1.35rem 1.25rem;
+  box-shadow: var(--rw-shadow-soft);
+  transform: translateY(-18px) scale(0.98);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-mobile-drawer.is-open .rw-mobile-drawer__panel {
+  transform: translateY(0) scale(1);
+}
+
+.rw-mobile-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.1rem;
+  display: grid;
+  gap: 0.28rem;
+}
+
+.rw-mobile-nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.62rem 1rem;
+  border-radius: 14px;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--rw-text-heading);
+  transition: background-color 0.25s ease, padding-inline-start 0.25s ease;
+}
+
+.rw-mobile-nav-link:hover,
+.rw-mobile-nav-link.is-active {
+  background-color: rgba(184, 203, 165, 0.25);
+  padding-inline-start: 1.35rem;
+}
+
+@media (max-width: 420px) {
+  .rw-navbar-wrap {
+    padding: 0.65rem 0.75rem;
+  }
+
+  .rw-navbar {
+    padding: 0.45rem 0.55rem 0.45rem 0.95rem;
+    gap: 0.5rem;
+  }
+
+  .rw-brand {
+    font-size: 1.25rem;
+    gap: 0.45rem;
+  }
+
+  .rw-brand__mark {
+    width: 30px;
+    height: 30px;
+  }
+
+  .rw-icon-toggle {
+    width: 34px;
+    height: 34px;
+  }
+
+  .rw-dir-toggle {
+    padding-inline: 0.55rem;
+    font-size: 0.68rem;
+  }
+}

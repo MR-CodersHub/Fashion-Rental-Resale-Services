@@ -1,0 +1,233 @@
+/* ==========================================================================
+   ReWear – Resale Marketplace Page Styles
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   SECTION 1: PREMIUM RESALE HERO (Second-Life Reveal)
+   -------------------------------------------------------------------------- */
+.rw-resale-hero {
+  position: relative;
+  padding-top: clamp(6.75rem, 11vw, 9rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+  background-color: var(--rw-bg-primary);
+  overflow: clip;
+}
+
+.rw-resale-hero__title {
+  font-size: clamp(2.3rem, 4.7vw, 4.1rem);
+  font-weight: 600;
+  line-height: 1.07;
+  margin-bottom: 1.25rem;
+}
+
+.rw-resale-hero__title em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--rw-accent-primary);
+}
+
+@keyframes rwSecondLifeReveal {
+  0% {
+    opacity: 0;
+    clip-path: inset(16% 12% 0 0 round 190px 28px 140px 28px);
+    transform: scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 190px 28px 140px 28px);
+    transform: scale(1);
+  }
+}
+
+.rw-resale-hero__visual {
+  position: relative;
+  max-width: 480px;
+  margin-inline-start: auto;
+}
+
+.rw-resale-hero__frame {
+  border-radius: 190px 28px 140px 28px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border: 6px solid var(--rw-bg-elevated);
+  box-shadow: var(--rw-shadow-soft);
+  background: var(--rw-beige);
+  animation: rwSecondLifeReveal 1.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+[dir="rtl"] .rw-resale-hero__frame {
+  border-radius: 28px 190px 28px 140px;
+}
+
+.rw-resale-hero__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.rw-resale-hero__tag {
+  position: absolute;
+  top: 24px;
+  inset-inline-start: -16px;
+  background: var(--rw-glass-bg);
+  backdrop-filter: blur(12px);
+  border: 1px dashed var(--rw-sage);
+  border-radius: 999px;
+  padding: 0.48rem 1rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--rw-text-heading);
+  box-shadow: var(--rw-shadow-card);
+  z-index: 3;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 2: DISCOVER BY STYLE
+   -------------------------------------------------------------------------- */
+.rw-style-gallery {
+  background: var(--rw-bg-secondary);
+  border-radius: 34px;
+  padding: clamp(1.5rem, 3.5vw, 2.75rem);
+  box-shadow: var(--rw-shadow-soft);
+}
+
+.rw-style-gallery__img {
+  border-radius: 28px 130px 28px 28px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--rw-cream);
+  box-shadow: var(--rw-shadow-card);
+}
+
+.rw-style-gallery__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 4: CONDITION GRADES & BADGES
+   -------------------------------------------------------------------------- */
+.rw-condition-legend {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.rw-condition-legend__item {
+  background: var(--rw-bg-elevated);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 16px;
+  padding: 0.85rem 1rem;
+}
+
+.rw-cond-badge {
+  display: inline-block;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.rw-cond-badge--like-new {
+  background: rgba(184, 203, 165, 0.9);
+  color: var(--rw-olive);
+}
+
+.rw-cond-badge--excellent {
+  background: rgba(113, 134, 106, 0.22);
+  color: var(--rw-text-heading);
+}
+
+.rw-cond-badge--good {
+  background: rgba(220, 205, 184, 0.65);
+  color: var(--rw-charcoal);
+}
+
+.rw-cond-badge--fair {
+  background: rgba(64, 60, 53, 0.14);
+  color: var(--rw-text-heading);
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 7 & 8: VALUE SPLIT & SELLER INVITATION
+   -------------------------------------------------------------------------- */
+.rw-circulation-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  background: var(--rw-bg-elevated);
+  border: 1px dashed var(--rw-sage);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--rw-text-heading);
+  margin-top: 1.5rem;
+}
+
+@keyframes rwHangerSlide {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(6px); }
+}
+
+.rw-circulation-pill i {
+  color: var(--rw-sage);
+  animation: rwHangerSlide 3s ease-in-out infinite;
+}
+
+.rw-seller-box {
+  background: var(--rw-olive);
+  color: var(--rw-cream);
+  border-radius: 36px;
+  padding: clamp(2rem, 4.5vw, 3.75rem);
+  box-shadow: var(--rw-shadow-soft);
+}
+
+.rw-seller-box h2 {
+  color: var(--rw-cream);
+}
+
+.rw-seller-img {
+  border-radius: 28px 130px 28px 28px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: 4px solid rgba(246, 240, 229, 0.18);
+}
+
+.rw-seller-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 991.98px) {
+  .rw-condition-legend {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rw-condition-legend {
+    grid-template-columns: 1fr;
+  }
+
+  .rw-resale-hero__tag {
+    inset-inline-start: 8px;
+    top: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rw-resale-hero__frame,
+  .rw-circulation-pill i {
+    animation: none !important;
+  }
+}

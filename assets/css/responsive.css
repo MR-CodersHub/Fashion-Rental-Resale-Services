@@ -1,0 +1,205 @@
+/* ==========================================================================
+   ReWear – Responsive Breakpoints (320px to 1920px+)
+   ========================================================================== */
+
+/* Tablet & Below (< 992px) */
+@media (max-width: 991.98px) {
+  .rw-hero {
+    padding-top: 6rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .rw-hero__stage {
+    min-height: 440px;
+    margin-top: 2.5rem;
+  }
+
+  .rw-hero__main-frame {
+    width: min(85%, 360px);
+  }
+
+  .rw-hero__secondary-frame {
+    width: 155px;
+    bottom: -10px;
+    inset-inline-start: 4%;
+  }
+
+  .rw-fabric-tag--top {
+    top: 16px;
+    inset-inline-end: 2%;
+  }
+
+  .rw-fabric-tag--bottom {
+    bottom: 24px;
+    inset-inline-end: 2%;
+  }
+
+  /* Category Grid Tablet */
+  .rw-category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 260px;
+  }
+
+  .rw-cat-card--womens,
+  .rw-cat-card--mens,
+  .rw-cat-card--ethnic,
+  .rw-cat-card--casual {
+    grid-column: span 1;
+    grid-row: span 1;
+    border-radius: 24px;
+  }
+
+  .rw-cat-card--accessories {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  /* Journey Connector -> Vertical on Mobile/Tablet */
+  .rw-journey__connector {
+    display: none;
+  }
+
+  .rw-journey__steps {
+    position: relative;
+  }
+
+  .rw-journey__steps::before {
+    content: '';
+    position: absolute;
+    top: 60px;
+    bottom: 60px;
+    left: 50%;
+    width: 1.5px;
+    border-left: 2px dashed var(--rw-border-strong);
+    transform: translateX(-50%);
+    z-index: 0;
+  }
+
+  .rw-step {
+    background-color: var(--rw-bg-primary);
+    border-radius: 24px;
+    margin-bottom: 1rem;
+  }
+
+  .rw-section--beige .rw-step {
+    background-color: var(--rw-bg-secondary);
+  }
+
+  .rw-dual-panel--rent,
+  .rw-dual-panel--resale {
+    border-radius: 28px;
+  }
+}
+
+/* Mobile (< 576px) */
+@media (max-width: 575.98px) {
+  .rw-section {
+    padding-block: 3.5rem;
+  }
+
+  .rw-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .rw-hero__actions .rw-btn {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .rw-hero__pillars {
+    gap: 1rem;
+  }
+
+  .rw-hero__stage {
+    min-height: 380px;
+  }
+
+  .rw-hero__main-frame {
+    width: 82%;
+    border-radius: 160px 160px 22px 22px;
+  }
+
+  .rw-hero__secondary-frame {
+    width: 128px;
+    bottom: -14px;
+    inset-inline-start: 0;
+  }
+
+  .rw-fabric-tag {
+    padding: 0.55rem 0.75rem;
+    border-radius: 12px;
+  }
+
+  .rw-fabric-tag--top {
+    top: 8px;
+    inset-inline-end: 0;
+  }
+
+  .rw-fabric-tag--bottom {
+    display: none;
+  }
+
+  /* Category Grid Mobile */
+  .rw-category-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 240px;
+  }
+
+  .rw-cat-card--womens,
+  .rw-cat-card--mens,
+  .rw-cat-card--ethnic,
+  .rw-cat-card--casual,
+  .rw-cat-card--accessories {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  .rw-intro__stamp {
+    width: 102px;
+    height: 102px;
+    top: -8px;
+    inset-inline-end: 4px;
+  }
+
+  .rw-intro__stamp svg {
+    width: 90px;
+    height: 90px;
+  }
+
+  .rw-cta-box {
+    padding: 1.75rem 1.35rem;
+    border-radius: 28px;
+  }
+}
+
+/* Extra Small Mobile (320px - 375px) */
+@media (max-width: 375px) {
+  .rw-hero__title {
+    font-size: 2.2rem;
+  }
+
+  .rw-hero__title .rw-title-sub {
+    font-size: 1.4rem;
+  }
+
+  .rw-section-title {
+    font-size: 1.85rem;
+  }
+
+  .rw-btn {
+    padding: 0.5rem 0.5rem 0.5rem 1.15rem;
+    font-size: 0.86rem;
+  }
+
+  [dir="rtl"] .rw-btn {
+    padding: 0.5rem 1.15rem 0.5rem 0.5rem;
+  }
+}
+
+/* Large Desktops (1440px+) */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+}

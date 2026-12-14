@@ -1,0 +1,15 @@
+/* ==========================================================================
+   ReWear – Image Fallbacks & Loading Placeholders
+   ========================================================================== */
+
+.rw-img-fallback {
+  background: linear-gradient(135deg, var(--rw-beige) 0%, var(--rw-cream) 50%, var(--rw-pista) 100%);
+  background-size: 200% 200%;
+}
+
+img.rw-img-broken {
+  opacity: 0.92;
+  object-fit: contain !important;
+  padding: 2rem;
+  background-color: var(--rw-beige);
+}

@@ -1,0 +1,663 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+  <title>Resale Marketplace â€” ReWear | Wear More. Waste Less.</title>
+  <meta name="description"
+    content="Good style deserves more than one story. Discover pre-loved clothing and accessories curated for condition, transparency, and another chapter." />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ReWear Shared & Resale CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/navbar.css" />
+  <link rel="stylesheet" href="../assets/css/cart.css" />
+  <link rel="stylesheet" href="../assets/css/footer.css" />
+  <link rel="stylesheet" href="../assets/css/animations.css" />
+  <link rel="stylesheet" href="../assets/css/section-shapes.css" />
+  <link rel="stylesheet" href="../assets/css/cta.css" />
+  <link rel="stylesheet" href="../assets/css/collection.css" />
+  <link rel="stylesheet" href="../assets/css/rent.css" />
+  <link rel="stylesheet" href="../assets/css/rental-wardrobe.css" />
+  <link rel="stylesheet" href="../assets/css/garment-inspection.css" />
+  <link rel="stylesheet" href="../assets/css/resale.css" />
+  <link rel="stylesheet" href="../assets/images/image-fallbacks.css" />
+
+  <!-- Apply saved theme & direction early -->
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/direction.js"></script>
+</head>
+
+<body>
+  <a href="#main-content" class="rw-skip-link">Skip to main content</a>
+
+  <!-- Reusable Navbar Component -->
+  <div id="rewear-navbar" data-root="../" data-active="resale"></div>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         SECTION 1: PREMIUM RESALE HERO
+         =================================================================== -->
+    <section class="rw-resale-hero" aria-labelledby="resaleHeroHeading">
+      <div class="rw-hero__bg-shape rw-hero__bg-shape--blob rw-float-slow" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <span class="rw-eyebrow rw-stagger-1">Resale Marketplace</span>
+            <h1 id="resaleHeroHeading" class="rw-resale-hero__title rw-stagger-2">
+              Good Style Deserves <em>More Than One Story.</em>
+            </h1>
+            <p class="rw-lead mb-4 rw-stagger-3">
+              Discover thoughtfully selected pre-loved fashion, find pieces worth keeping, and give great clothing
+              another chapter.
+            </p>
+            <div class="d-flex flex-wrap gap-3 rw-stagger-4">
+              <a href="#preloved-collection" class="rw-btn rw-btn--primary">
+                <span>Explore Pre-Loved Collection</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </a>
+              <a href="#how-resale-works" class="rw-btn rw-btn--secondary">
+                <span>How Resale Works</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-down-right"></i></span>
+              </a>
+            </div>
+            <div class="rw-scroll-cue mt-4 rw-stagger-5">
+              <span class="rw-scroll-cue__line" aria-hidden="true"></span>
+              <span>Looking for temporary wear? <a href="rental.html" class="text-decoration-underline ms-1"
+                  style="color: var(--rw-accent-primary);">Explore Rental</a></span>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="rw-resale-hero__visual">
+              <span class="rw-resale-hero__tag rw-float-slow">A Second Life in Style</span>
+              <div class="rw-resale-hero__frame rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/95/74/a3/9574a33862f04e51c74beaaedb85c346.jpg"
+                  alt="Model wearing pre-loved beige cropped jacket and pleated wide trousers" class="rw-slow-zoom"
+                  loading="eager" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 2: DISCOVER BY STYLE
+         =================================================================== -->
+    <section class="rw-section rw-section--cream pt-0" aria-labelledby="resaleStyleHeading">
+      <div class="container">
+        <div class="text-center mb-4 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">Discover by Style</span>
+          <h2 id="resaleStyleHeading" class="rw-section-title">
+            Find Pieces That Feel <em>Like You.</em>
+          </h2>
+        </div>
+
+        <div class="rw-occasion-strip" id="rwResaleStyleTabs" role="tablist" aria-label="Resale style categories"></div>
+
+        <div class="rw-style-gallery rw-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="rw-style-gallery__img rw-img-fallback">
+                <img id="rwResaleStyleImg" src="" alt="" loading="lazy" />
+              </div>
+            </div>
+            <div class="col-lg-6 ps-lg-4">
+              <span class="rw-eyebrow">Pre-Loved Category</span>
+              <h3 id="rwResaleStyleTitle" class="h2 mb-3"></h3>
+              <p id="rwResaleStyleDesc" class="rw-lead mb-4"></p>
+              <button type="button" class="rw-btn rw-btn--primary" id="rwResaleStyleBtn">
+                <span>Browse This Category</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Double-Wave Divider -->
+    <div class="rw-divider rw-divider--double-wave" style="background-color: var(--rw-bg-primary);" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path class="rw-wave-front-beige" d="M0,62 C340,14 680,90 1020,46 C1220,20 1340,60 1440,54 L1440,96 L0,96 Z" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 3: INTERACTIVE SECOND-LIFE STUDIO
+         =================================================================== -->
+    <section class="rw-studio-section" aria-labelledby="studioHeading">
+      <div class="container">
+        <div class="text-center mb-4 mb-lg-5 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">Interactive Second-Life Studio</span>
+          <h2 id="studioHeading" class="rw-section-title">
+            Every Piece Has a Story. Find Its <em>Next Chapter.</em>
+          </h2>
+          <p class="rw-lead mx-auto">
+            Select any garment below and hover or tap the numbered markers to inspect its details with the Garment
+            Detail Lens.
+          </p>
+        </div>
+
+        <div class="rw-studio-shell">
+          <div class="rw-studio-grid">
+            <!-- Left: Editorial Description + Detail Lens -->
+            <div class="rw-studio-story-card" id="rwStudioStory" aria-live="polite"></div>
+
+            <!-- Center: Garment Stage with Lens Pins -->
+            <div class="rw-studio-center">
+              <div class="rw-studio-garment-stage" id="rwStudioStage"></div>
+            </div>
+
+            <!-- Right: Verified Condition & Resale Pricing -->
+            <div class="rw-studio-condition-panel" id="rwStudioCondition" aria-live="polite"></div>
+          </div>
+
+          <!-- Bottom Featured Garment Selector -->
+          <div class="rw-studio-selector" id="rwStudioSelector" aria-label="Choose featured pre-loved garment"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fabric Hem Divider -->
+    <div class="rw-divider rw-divider--fabric-hem" style="background-color: var(--rw-bg-secondary);" aria-hidden="true">
+      <svg viewBox="0 0 1440 92" preserveAspectRatio="none">
+        <path style="fill: var(--rw-bg-primary);" d="M0,34 Q360,84 720,44 T1440,38 L1440,92 L0,92 Z" />
+        <path class="rw-hem-stitch" d="M0,42 Q360,92 720,52 T1440,46" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 4: EXPLORE THE PRE-LOVED COLLECTION
+         =================================================================== -->
+    <section id="preloved-collection" class="rw-section rw-section--cream" aria-labelledby="prelovedHeading">
+      <div class="container">
+        <div class="row align-items-end mb-4 g-3">
+          <div class="col-lg-7 rw-reveal">
+            <span class="rw-eyebrow">Pre-Loved Marketplace</span>
+            <h2 id="prelovedHeading" class="rw-section-title mb-2">
+              Pre-Loved. Ready for Your <em>Wardrobe.</em>
+            </h2>
+          </div>
+          <div class="col-lg-5 d-flex justify-content-lg-end align-items-center gap-3 rw-reveal">
+            <span id="rwResaleCount" class="small fw-semibold" style="color: var(--rw-text-muted);"></span>
+            <div class="rw-view-toggle" role="group" aria-label="Toggle view">
+              <button type="button" class="rw-view-btn is-active" id="rwResaleGridBtn" aria-label="Grid view">
+                <i class="bi bi-grid-3x3-gap"></i>
+              </button>
+              <button type="button" class="rw-view-btn" id="rwResaleListBtn" aria-label="List view">
+                <i class="bi bi-list-ul"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Condition Grade Legend -->
+        <div class="rw-condition-legend rw-reveal">
+          <div class="rw-condition-legend__item">
+            <span class="rw-cond-badge rw-cond-badge--like-new mb-1">Like New</span>
+            <p class="small mb-0" style="color: var(--rw-text-muted);">Worn once or unworn; no visible signs of wear.
+            </p>
+          </div>
+          <div class="rw-condition-legend__item">
+            <span class="rw-cond-badge rw-cond-badge--excellent mb-1">Excellent</span>
+            <p class="small mb-0" style="color: var(--rw-text-muted);">Gently worn with minimal signs of prior use.</p>
+          </div>
+          <div class="rw-condition-legend__item">
+            <span class="rw-cond-badge rw-cond-badge--good mb-1">Good</span>
+            <p class="small mb-0" style="color: var(--rw-text-muted);">Well cared for with light natural wear disclosed.
+            </p>
+          </div>
+          <div class="rw-condition-legend__item">
+            <span class="rw-cond-badge rw-cond-badge--fair mb-1">Fair</span>
+            <p class="small mb-0" style="color: var(--rw-text-muted);">Visible character or wear noted upfront.</p>
+          </div>
+        </div>
+
+        <!-- Functional Filter Bar -->
+        <div class="rw-filter-bar rw-reveal">
+          <div class="row g-2 g-md-3 align-items-center">
+            <div class="col-12 col-md-4 col-lg-3">
+              <label for="rwResaleSearch" class="visually-hidden">Search pre-loved pieces</label>
+              <input type="search" id="rwResaleSearch" class="form-control rw-filter-control"
+                placeholder="Search name or brand..." />
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <label for="rwResaleGender" class="visually-hidden">Style</label>
+              <select id="rwResaleGender" class="form-select rw-filter-control">
+                <option value="all">All Styles</option>
+                <option value="Women's Wear">Women's Wear</option>
+                <option value="Men's Wear">Men's Wear</option>
+                <option value="Unisex">Unisex</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <label for="rwResaleCategory" class="visually-hidden">Category</label>
+              <select id="rwResaleCategory" class="form-select rw-filter-control">
+                <option value="all">All Categories</option>
+                <option value="womens">Women's Wear</option>
+                <option value="mens">Men's Wear</option>
+                <option value="ethnic">Ethnic &amp; Traditional</option>
+                <option value="casual">Casual &amp; Everyday</option>
+                <option value="occasion">Occasion Wear</option>
+                <option value="accessories">Bags &amp; Accessories</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <label for="rwResaleBrand" class="visually-hidden">Brand</label>
+              <select id="rwResaleBrand" class="form-select rw-filter-control">
+                <option value="all">All Brands</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3 col-lg-1">
+              <label for="rwResaleSize" class="visually-hidden">Size</label>
+              <select id="rwResaleSize" class="form-select rw-filter-control">
+                <option value="all">Size</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="Free Size">Free</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-6 col-lg-2">
+              <label for="rwResaleSort" class="visually-hidden">Sort</label>
+              <select id="rwResaleSort" class="form-select rw-filter-control">
+                <option value="recommended">Recommended</option>
+                <option value="newest">Newest Listings</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+
+            <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2 mt-1 border-top"
+              style="border-color: var(--rw-border-subtle) !important;">
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <select id="rwResaleCondition" class="form-select form-select-sm rw-filter-control"
+                  style="min-height: 36px; width: auto;" aria-label="Condition filter">
+                  <option value="all">All Conditions</option>
+                  <option value="Like New">Like New</option>
+                  <option value="Excellent">Excellent</option>
+                  <option value="Good">Good</option>
+                  <option value="Fair">Fair</option>
+                </select>
+                <select id="rwResaleColour" class="form-select form-select-sm rw-filter-control"
+                  style="min-height: 36px; width: auto;" aria-label="Colour filter">
+                  <option value="all">All Colours</option>
+                  <option value="Beige">Beige</option>
+                  <option value="Cream">Cream</option>
+                  <option value="Green">Green</option>
+                  <option value="Charcoal">Charcoal</option>
+                </select>
+                <div class="d-flex align-items-center gap-2">
+                  <label for="rwResalePriceRange" class="small fw-semibold text-nowrap mb-0">Max Price:</label>
+                  <input type="range" id="rwResalePriceRange" class="form-range" min="1500" max="12000" step="500"
+                    value="12000" style="width: 120px;" />
+                  <span id="rwResalePriceVal" class="small fw-bold">â‚¹12,000</span>
+                </div>
+              </div>
+              <button type="button" id="rwResaleClear" class="btn btn-sm btn-link text-decoration-none p-0"
+                style="color: var(--rw-accent-primary); font-weight: 600;">
+                <i class="bi bi-arrow-counterclockwise me-1"></i> Clear All Filters
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="rw-active-filters" id="rwResaleActivePills"></div>
+
+        <!-- Pre-Loved Product Grid -->
+        <div class="row g-4 rw-col-grid" id="rwResaleGrid"></div>
+
+        <div class="text-center mt-5">
+          <button type="button" class="rw-btn rw-btn--secondary" id="rwResaleLoadMore">
+            <span>Load More Pieces</span>
+            <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: UNDERSTAND THE GARMENT BEFORE YOU BUY
+         =================================================================== -->
+    <section class="rw-section rw-section--beige" aria-labelledby="inspectHeading">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6 rw-reveal-scale">
+            <div class="rw-inspect-stage" id="rwInspectStage">
+              <img src="../assets/images/showroom/trench-front.png"
+                alt="Pre-loved oatmeal belted trench coat with interactive inspection hotspots" loading="lazy" />
+              <button type="button" class="rw-hotspot-pin is-active" data-spot="fabric" style="top: 26%; left: 48%;"
+                aria-label="Inspect Fabric Texture">1</button>
+              <button type="button" class="rw-hotspot-pin" data-spot="stitching" style="top: 40%; left: 36%;"
+                aria-label="Inspect Stitching and Seams">2</button>
+              <button type="button" class="rw-hotspot-pin" data-spot="buttons" style="top: 52%; left: 55%;"
+                aria-label="Inspect Buttons and Hardware">3</button>
+              <button type="button" class="rw-hotspot-pin" data-spot="wear" style="top: 66%; left: 45%;"
+                aria-label="Inspect Disclosed Wear">4</button>
+              <button type="button" class="rw-hotspot-pin" data-spot="pattern" style="top: 80%; left: 54%;"
+                aria-label="Inspect Pattern and Detailing">5</button>
+            </div>
+          </div>
+
+          <div class="col-lg-6 rw-reveal" style="--rw-delay: 120ms;">
+            <span class="rw-eyebrow">Honest Transparency</span>
+            <h2 id="inspectHeading" class="rw-section-title">
+              Details Matter. Know What <em>You're Choosing.</em>
+            </h2>
+            <p class="rw-lead mb-4">
+              Select any marker on the garment to view close-up details, disclosed condition notes, and care guidance
+              before you purchase.
+            </p>
+
+            <div class="rw-hotspot-detail-card" aria-live="polite">
+              <div class="rw-inspect-closeup">
+                <img id="rwInspectCloseImg" src="../assets/images/showroom/trench-front.png"
+                  alt="Garment detail inspection" />
+              </div>
+              <span id="rwInspectTag" class="rw-eyebrow mb-2">01 â€¢ Fabric Texture</span>
+              <h3 id="rwInspectTitle" class="h4 mb-2">Visible Weave &amp; Material Integrity</h3>
+              <p id="rwInspectDesc" class="mb-0" style="color: var(--rw-text-muted);"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 6: HOW RESALE WORKS
+         =================================================================== -->
+    <section id="how-resale-works" class="rw-section rw-section--cream" aria-labelledby="howResaleHeading">
+      <div class="container">
+        <div class="text-center mb-5 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">The Resale Journey</span>
+          <h2 id="howResaleHeading" class="rw-section-title">
+            A Better Way for Fashion to <em>Move Forward.</em>
+          </h2>
+        </div>
+
+        <div class="rw-rent-steps-wrap">
+          <div class="rw-rent-steps-line" id="rwResaleStepsLine" aria-hidden="true">
+            <div class="rw-rent-steps-line__fill"></div>
+          </div>
+
+          <div class="row g-4 rw-rent-steps-row">
+            <div class="col-lg-3 rw-reveal">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">01</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Discover</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Explore available pre-loved clothing and accessories across styles.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 rw-reveal" style="--rw-delay: 100ms;">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">02</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Evaluate</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Review the photographs, condition grade, size, and listing notes.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 rw-reveal" style="--rw-delay: 200ms;">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">03</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Choose</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Select the pre-loved piece you want to add to your wardrobe.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 rw-reveal" style="--rw-delay: 300ms;">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">04</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Own</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Complete your purchase through the available checkout process.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 7: THE VALUE OF CHOOSING PRE-LOVED
+         =================================================================== -->
+    <section class="rw-section rw-section--beige" aria-labelledby="valueHeading">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-5 rw-reveal-scale">
+            <div class="rw-intro__arch rw-img-fallback">
+              <img src="../assets/images/runway/women/look-03-model.jpg"
+                alt="Woman exploring pre-loved neutral garments in a curated boutique" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="col-lg-7 rw-reveal" style="--rw-delay: 120ms;">
+            <span class="rw-eyebrow">Why Pre-Loved</span>
+            <h2 id="valueHeading" class="rw-section-title">
+              Great Finds Don't Always <em>Need to Be New.</em>
+            </h2>
+
+            <div class="d-grid gap-3 mt-4">
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Discover distinctive pieces no longer found on standard retail racks.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Explore quality clothing across a wide range of accessible price points.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Find garments with character, natural patina, and enduring construction.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Give existing clothing another opportunity to be worn and appreciated.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Make more considered wardrobe choices at your own pace.</span>
+              </div>
+            </div>
+
+            <div class="rw-circulation-pill">
+              <span>Wardrobe A</span>
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              <span>Curated Second Chapter</span>
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              <span>Wardrobe B</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 8: SELLER INVITATION
+         =================================================================== -->
+    <section class="rw-section rw-section--cream" aria-labelledby="sellerHeading">
+      <div class="container">
+        <div class="rw-seller-box rw-reveal">
+          <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-6">
+              <span class="rw-eyebrow" style="color: var(--rw-pista);">Pass It Forward</span>
+              <h2 id="sellerHeading" class="rw-section-title">
+                Your Wardrobe Could Be Someone Else's <em>Favourite Find.</em>
+              </h2>
+              <p class="mb-4" style="color: var(--rw-beige);">
+                Have clothing you no longer wear? Give quality pieces another opportunity by listing them on ReWear.
+              </p>
+              <a href="contact.html#sell" class="rw-btn rw-btn--light">
+                <span>Explore Selling on ReWear</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </a>
+            </div>
+            <div class="col-lg-6">
+              <div class="rw-seller-img rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/de/3f/e9/de3fe9c0c161b7edc3bf1f7f02404757.jpg"
+                  alt="Curated garments prepared for their next chapter on ReWear" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 9: RESALE FAQ
+         =================================================================== -->
+    <section id="guidelines" class="rw-section rw-section--beige" aria-labelledby="resaleFaqHeading">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-5 rw-reveal">
+              <span class="rw-eyebrow justify-content-center">Resale Guidelines &amp; FAQs</span>
+              <h2 id="resaleFaqHeading" class="rw-section-title">
+                Before You Find Your Next <em>Favourite Piece.</em>
+              </h2>
+            </div>
+
+            <div class="accordion accordion-flush" id="rwResaleFaqAccordion"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 10: FINAL CTA (Exact Home 1 Background Image)
+         =================================================================== -->
+    <section class="rw-final-cta" aria-labelledby="resaleCtaHeading">
+      <img src="https://i.pinimg.com/736x/77/dd/eb/77ddeb65e0089c19e2d5d1287e7a5818.jpg"
+        alt="Man and woman dressed in contemporary neutral outfits" class="rw-final-cta__bg" loading="lazy" />
+      <div class="rw-final-cta__overlay" aria-hidden="true"></div>
+
+      <div class="rw-final-cta__content">
+        <span class="rw-final-cta__label">Wear More. Waste Less.</span>
+        <h2 id="resaleCtaHeading" class="rw-final-cta__heading">
+          Give Great Style Another Chapter.
+        </h2>
+        <p class="rw-final-cta__text">
+          Explore pre-loved pieces and find something worth making your own.
+        </p>
+        <a href="collection.html" class="rw-btn rw-btn--light">
+          <span>Explore the Collection</span>
+          <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Cart Drawer & Book Now Modal injected by assets/js/cart.js -->
+
+  <!-- Resale Quick View Modal -->
+  <div class="modal fade" id="rwResaleQuickModal" tabindex="-1" aria-labelledby="rwResaleModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 rounded-4 overflow-hidden"
+        style="background: var(--rw-bg-primary); color: var(--rw-text-primary);">
+        <div class="row g-0">
+          <div class="col-md-5 p-3 d-flex flex-column justify-content-between"
+            style="background: var(--rw-bg-secondary);">
+            <img id="rwResaleModalImg" src="" alt="" class="w-100 rounded-3 object-fit-contain"
+              style="height: 280px;" />
+            <div id="rwResaleModalThumbs" class="d-flex gap-2 justify-content-center mt-2"></div>
+          </div>
+          <div class="col-md-7 p-4 p-lg-5 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span id="rwResaleModalMeta" class="rw-col-card__meta mb-0"></span>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <h3 id="rwResaleModalTitle" class="h3 mb-2"></h3>
+              <p id="rwResaleModalCond" class="small fw-semibold mb-2" style="color: var(--rw-accent-primary);"></p>
+              <p id="rwResaleModalDesc" class="small mb-2" style="color: var(--rw-text-muted);"></p>
+              <p id="rwResaleModalMaterial" class="small mb-1"></p>
+              <p id="rwResaleModalWear" class="small mb-1" style="color: var(--rw-text-muted);"></p>
+              <p id="rwResaleModalCare" class="small mb-3" style="color: var(--rw-text-muted);"></p>
+
+              <div class="row g-2 p-3 rounded-3 mb-4"
+                style="background: var(--rw-bg-elevated); border: 1px solid var(--rw-border-subtle);">
+                <div class="col-6">
+                  <span class="rw-price-box__label">Resale Price</span>
+                  <span id="rwResaleModalPrice" class="rw-price-box__value"></span>
+                </div>
+                <div class="col-6">
+                  <span class="rw-price-box__label">Orig. Retail</span>
+                  <span id="rwResaleModalOrig" class="rw-rent-retail-strike"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="rw-btn rw-btn--primary flex-grow-1 justify-content-between"
+                id="rwResaleModalAddBtn">
+                <span>Add to Cart</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-bag-plus"></i></span>
+              </button>
+              <button type="button" class="rw-btn rw-btn--outline flex-grow-1 justify-content-between"
+                id="rwResaleModalBookBtn">
+                <span>Book Now</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Footer Component -->
+  <div id="rewear-footer" data-root="../"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ReWear Reusable Components & Resale Scripts -->
+  <script src="../components/navbar.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../components/footer.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/fabric-animations.js"></script>
+  <script src="../assets/js/resale-data.js"></script>
+  <script src="../assets/js/garment-inspection.js"></script>
+  <script src="../assets/js/resale.js"></script>
+</body>
+
+</html>

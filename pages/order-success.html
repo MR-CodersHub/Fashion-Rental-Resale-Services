@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+  <title>Order Complete â€” ReWear | Wear More. Waste Less.</title>
+  <meta name="description" content="Your ReWear demonstration order summary." />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ReWear Shared, Checkout & Order Flow CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/navbar.css" />
+  <link rel="stylesheet" href="../assets/css/cart.css" />
+  <link rel="stylesheet" href="../assets/css/footer.css" />
+  <link rel="stylesheet" href="../assets/css/checkout.css" />
+  <link rel="stylesheet" href="../assets/css/order-flow.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+
+  <!-- Apply saved theme & direction early -->
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/direction.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="rw-skip-link">Skip to main content</a>
+
+  <!-- Reusable Navbar Component -->
+  <div id="rewear-navbar" data-root="../" data-active=""></div>
+
+  <main id="main-content">
+    <section class="rw-flow-page" aria-labelledby="successHeading">
+      <div class="container">
+        <!-- Completed Demo Order View -->
+        <div class="rw-success-wrap" id="rwSuccessWrap">
+          <div class="rw-success-hero">
+            <span class="rw-success-particle rw-success-particle--1" aria-hidden="true"></span>
+            <span class="rw-success-particle rw-success-particle--2" aria-hidden="true"></span>
+            <span class="rw-success-particle rw-success-particle--3" aria-hidden="true"></span>
+
+            <div class="rw-success-check" aria-hidden="true">
+              <span class="rw-success-check__bg"></span>
+              <svg viewBox="0 0 48 48">
+                <path class="rw-success-check__path" d="M12 25L20.5 33.5L36 16" />
+              </svg>
+            </div>
+
+            <div class="rw-success-ref">
+              <span>Demonstration Order Reference:</span>
+              <strong id="rwSuccessOrderRef">RW-DEMO-2026-00000</strong>
+            </div>
+
+            <h1 id="successHeading" class="rw-success-title">Your ReWear Journey Starts Here!</h1>
+            <p class="rw-success-sub">
+              Your order demonstration has been completed successfully. Thank you for choosing a more thoughtful way to experience fashion.
+            </p>
+
+            <div class="rw-success-silhouette" aria-hidden="true">
+              <svg width="42" height="48" viewBox="0 0 64 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 8C32 5.8 33.8 4 36 4C38.2 4 40 5.8 40 8C40 10.2 38.2 12 36 12H32V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <path d="M12 27L32 16L52 27" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M18 28L14 64H50L46 28L38 25C35 28 29 28 26 25L18 28Z" fill="rgba(184, 203, 165, 0.25)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="rw-success-disclaimer" role="note">
+            <i class="bi bi-info-circle-fill flex-shrink-0" aria-hidden="true"></i>
+            <span>This is a demonstration order. No payment has been collected and no real order has been placed.</span>
+          </div>
+
+          <div class="rw-success-details">
+            <div class="rw-success-meta-grid">
+              <div>
+                <span class="rw-success-meta-label">Customer Name</span>
+                <span class="rw-success-meta-val" id="rwSuccessCustomer">â€”</span>
+              </div>
+              <div>
+                <span class="rw-success-meta-label">Demonstration Reference</span>
+                <span class="rw-success-meta-val" id="rwSuccessRefMeta">â€”</span>
+              </div>
+              <div>
+                <span class="rw-success-meta-label">Delivery Address</span>
+                <span class="rw-success-meta-val" id="rwSuccessAddress">â€”</span>
+              </div>
+            </div>
+
+            <h2 class="h5 font-display mb-3" style="color: var(--rw-text-heading);">Items Included</h2>
+            <div id="rwSuccessItems"></div>
+            <div id="rwSuccessTotals" class="rw-summary-totals"></div>
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-4 pt-2">
+              <a href="../index.html" class="rw-btn rw-btn--outline">
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-house"></i></span>
+                <span>Back to Home</span>
+              </a>
+              <a href="collection.html" class="rw-btn rw-btn--primary">
+                <span>Continue Shopping</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fallback when accessed directly without a completed demo order -->
+        <div class="rw-proc-card d-none" id="rwSuccessFallback">
+          <div class="rw-cart-empty__icon" aria-hidden="true"><i class="bi bi-bag"></i></div>
+          <h1 class="rw-proc-title">No Demonstration Order Found</h1>
+          <p class="rw-proc-sub">
+            It looks like you arrived here without completing the checkout demonstration. Start by exploring our collection.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a href="collection.html" class="rw-btn rw-btn--primary">
+              <span>Continue Shopping</span>
+              <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+            </a>
+            <a href="../index.html" class="rw-btn rw-btn--outline">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Component -->
+  <div id="rewear-footer" data-root="../"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ReWear Scripts -->
+  <script src="../components/navbar.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../components/footer.js"></script>
+  <script src="../assets/js/order-success.js"></script>
+</body>
+</html>

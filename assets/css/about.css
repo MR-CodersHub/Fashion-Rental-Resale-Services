@@ -1,0 +1,660 @@
+/* ==========================================================================
+   ReWear – About Page Editorial Styles
+   Continues the Home 1 Design System (Cream, Beige, Pista, Sage, Olive)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   SECTION 1: ABOUT HERO
+   -------------------------------------------------------------------------- */
+.rw-about-hero {
+  position: relative;
+  padding-top: clamp(6.75rem, 11vw, 9rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+  background-color: var(--rw-bg-primary);
+  overflow: clip;
+}
+
+.rw-about-hero__title {
+  font-size: clamp(2.25rem, 4.5vw, 3.95rem);
+  font-weight: 600;
+  line-height: 1.08;
+  margin-bottom: 1.35rem;
+}
+
+.rw-about-hero__title em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--rw-accent-primary);
+}
+
+.rw-about-hero__split {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 1.15rem;
+  align-items: end;
+}
+
+.rw-about-hero__img-main {
+  border-radius: 200px 28px 28px 28px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  box-shadow: var(--rw-shadow-soft);
+  border: 5px solid var(--rw-bg-elevated);
+  background-color: var(--rw-beige);
+}
+
+[dir="rtl"] .rw-about-hero__img-main {
+  border-radius: 28px 200px 28px 28px;
+}
+
+.rw-about-hero__img-sub {
+  border-radius: 24px 24px 120px 24px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  box-shadow: var(--rw-shadow-card);
+  border: 5px solid var(--rw-bg-elevated);
+  background-color: var(--rw-beige);
+  margin-bottom: 2.25rem;
+}
+
+[dir="rtl"] .rw-about-hero__img-sub {
+  border-radius: 24px 24px 24px 120px;
+}
+
+.rw-about-hero__img-main img,
+.rw-about-hero__img-sub img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.rw-about-vertical-label {
+  position: absolute;
+  top: 1.25rem;
+  inset-inline-end: -0.75rem;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--rw-accent-primary);
+  background: var(--rw-glass-bg);
+  backdrop-filter: blur(8px);
+  padding: 0.85rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--rw-border-subtle);
+  z-index: 3;
+}
+
+.rw-scroll-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rw-text-muted);
+  margin-top: 2rem;
+}
+
+.rw-scroll-cue__line {
+  width: 36px;
+  height: 1px;
+  background-color: var(--rw-sage);
+  position: relative;
+  overflow: hidden;
+}
+
+.rw-scroll-cue__line::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--rw-olive);
+  animation: rwScrollPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes rwScrollPulse {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 2: THE STORY BEHIND REWEAR
+   -------------------------------------------------------------------------- */
+.rw-story-section {
+  position: relative;
+  background-color: var(--rw-bg-secondary);
+  padding-block: var(--rw-section-py);
+  overflow: clip;
+}
+
+.rw-story-thread-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.55;
+}
+
+.rw-story-thread-path {
+  fill: none;
+  stroke: var(--rw-sage);
+  stroke-width: 1.5;
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  transition: stroke-dashoffset 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-story-thread-path.is-drawn {
+  stroke-dashoffset: 0;
+}
+
+.rw-story-collage {
+  position: relative;
+  padding-bottom: 3rem;
+}
+
+.rw-story-collage__main {
+  border-radius: 32px 160px 32px 32px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  width: 88%;
+  box-shadow: var(--rw-shadow-soft);
+  border: 6px solid var(--rw-bg-primary);
+  background-color: var(--rw-cream);
+}
+
+[dir="rtl"] .rw-story-collage__main {
+  border-radius: 160px 32px 32px 32px;
+}
+
+.rw-story-collage__sub-1 {
+  position: absolute;
+  bottom: 0;
+  inset-inline-end: 0;
+  width: clamp(140px, 19vw, 205px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid var(--rw-bg-secondary);
+  box-shadow: var(--rw-shadow-soft);
+  z-index: 2;
+}
+
+.rw-story-collage__sub-2 {
+  position: absolute;
+  top: 12%;
+  inset-inline-end: 2%;
+  width: clamp(115px, 15vw, 165px);
+  aspect-ratio: 3 / 4;
+  border-radius: 18px 64px 18px 18px;
+  overflow: hidden;
+  border: 4px solid var(--rw-bg-secondary);
+  box-shadow: var(--rw-shadow-card);
+  z-index: 2;
+}
+
+.rw-story-collage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rw-story-highlight {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.9rem);
+  font-style: italic;
+  line-height: 1.35;
+  color: var(--rw-text-heading);
+  padding: 1.25rem 1.5rem;
+  border-inline-start: 3px solid var(--rw-sage);
+  background: var(--rw-bg-elevated);
+  border-radius: 0 20px 20px 0;
+  margin-block: 1.75rem;
+}
+
+[dir="rtl"] .rw-story-highlight {
+  border-radius: 20px 0 0 20px;
+}
+
+.rw-story-points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.rw-story-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.96rem;
+  color: var(--rw-text-primary);
+}
+
+.rw-story-points li i {
+  color: var(--rw-accent-primary);
+  margin-top: 0.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 3: WHY WE EXIST (3 Editorial Panels)
+   -------------------------------------------------------------------------- */
+.rw-exist-wrap {
+  position: relative;
+}
+
+.rw-exist-thread {
+  position: absolute;
+  top: 38px;
+  left: 10%;
+  width: 80%;
+  height: 90px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.rw-exist-thread path {
+  fill: none;
+  stroke: var(--rw-sage);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 6;
+  opacity: 0.65;
+}
+
+.rw-exist-panel {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.rw-exist-panel__num {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 4.5vw, 3.8rem);
+  font-weight: 700;
+  line-height: 0.95;
+  color: var(--rw-text-heading);
+  margin-bottom: 1rem;
+  display: inline-block;
+  position: relative;
+}
+
+.rw-exist-panel__num::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  inset-inline-start: 0;
+  width: 48px;
+  height: 10px;
+  background-color: var(--rw-pista);
+  opacity: 0.65;
+  z-index: -1;
+  border-radius: 999px;
+}
+
+.rw-exist-panel__media {
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  margin-bottom: 1.35rem;
+  box-shadow: var(--rw-shadow-card);
+  background-color: var(--rw-beige);
+}
+
+.rw-exist-panel__media--arch {
+  border-radius: 180px 180px 24px 24px;
+}
+
+.rw-exist-panel__media--leaf {
+  border-radius: 28px 120px 28px 120px;
+}
+
+.rw-exist-panel__media--cut {
+  border-radius: 120px 28px 28px 28px;
+}
+
+.rw-exist-panel__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-exist-panel:hover .rw-exist-panel__media img {
+  transform: scale(1.06);
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 4: HOW THE REWEAR ECOSYSTEM WORKS
+   -------------------------------------------------------------------------- */
+.rw-ecosystem-wrap {
+  position: relative;
+}
+
+.rw-ecosystem-ribbon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: var(--rw-pista);
+  color: var(--rw-olive);
+  border: 6px solid var(--rw-bg-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  box-shadow: var(--rw-shadow-soft);
+  z-index: 4;
+}
+
+.rw-eco-panel {
+  position: relative;
+  border-radius: 36px;
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--rw-shadow-soft);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-eco-panel:hover {
+  transform: translateY(-4px);
+}
+
+.rw-eco-panel--rent {
+  background-color: var(--rw-bg-primary);
+  border-radius: 36px 140px 36px 36px;
+}
+
+.rw-eco-panel--resale {
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  border-radius: 36px 36px 36px 140px;
+}
+
+.rw-eco-panel--resale h3,
+.rw-eco-panel--resale p {
+  color: var(--rw-cream);
+}
+
+.rw-eco-panel__img {
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  margin-top: 1.75rem;
+}
+
+.rw-eco-panel__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-eco-panel:hover .rw-eco-panel__img img {
+  transform: scale(1.04);
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 5: SUSTAINABILITY GARMENT JOURNEY (DISCOVER -> WEAR -> PASS ON)
+   -------------------------------------------------------------------------- */
+.rw-journey-flow {
+  position: relative;
+  margin-top: 2.5rem;
+}
+
+.rw-journey-flow__arrows {
+  position: absolute;
+  top: 135px;
+  left: 16%;
+  width: 68%;
+  height: 64px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.rw-journey-flow__arrows path {
+  fill: none;
+  stroke: var(--rw-sage);
+  stroke-width: 1.6;
+  stroke-dasharray: 6 6;
+}
+
+.rw-stage-card {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.rw-stage-card__img {
+  width: min(100%, 290px);
+  aspect-ratio: 4 / 5;
+  margin-inline: auto;
+  border-radius: 200px 200px 28px 28px;
+  overflow: hidden;
+  box-shadow: var(--rw-shadow-card);
+  margin-bottom: 1.35rem;
+  border: 4px solid var(--rw-bg-elevated);
+}
+
+.rw-stage-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.rw-stage-card__tag {
+  display: inline-block;
+  padding: 0.32rem 0.9rem;
+  border-radius: 999px;
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 0.65rem;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 6: THE REWEAR EXPERIENCE (Interactive Horizontal Editorial Strip)
+   -------------------------------------------------------------------------- */
+.rw-exp-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.rw-exp-item {
+  position: relative;
+  border-radius: 28px;
+  overflow: hidden;
+  min-height: 410px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.5rem;
+  cursor: pointer;
+  isolation: isolate;
+  box-shadow: var(--rw-shadow-card);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-exp-item img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  z-index: -2;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-exp-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(40, 48, 38, 0.1) 20%, rgba(28, 34, 26, 0.86) 100%);
+  z-index: -1;
+}
+
+.rw-exp-item__num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--rw-pista);
+  margin-bottom: 0.3rem;
+}
+
+.rw-exp-item__title {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--rw-cream);
+  margin-bottom: 0.45rem;
+}
+
+.rw-exp-item__desc {
+  font-size: 0.9rem;
+  color: var(--rw-beige);
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.45s ease, opacity 0.45s ease;
+  margin: 0;
+}
+
+.rw-exp-item:hover img,
+.rw-exp-item.is-active img {
+  transform: scale(1.06);
+}
+
+.rw-exp-item:hover .rw-exp-item__desc,
+.rw-exp-item:focus-within .rw-exp-item__desc,
+.rw-exp-item.is-active .rw-exp-item__desc {
+  max-height: 110px;
+  opacity: 1;
+}
+
+/* --------------------------------------------------------------------------
+   SECTION 7: OUR VISION
+   -------------------------------------------------------------------------- */
+.rw-vision-section {
+  position: relative;
+  background-color: var(--rw-bg-dark);
+  color: var(--rw-cream);
+  padding-block: var(--rw-section-py);
+  overflow: clip;
+}
+
+.rw-vision-section h2 {
+  color: var(--rw-cream);
+}
+
+.rw-vision-img {
+  border-radius: 240px 240px 28px 28px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border: 6px solid rgba(246, 240, 229, 0.15);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.3);
+}
+
+.rw-vision-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .rw-exist-thread,
+  .rw-journey-flow__arrows {
+    display: none;
+  }
+
+  .rw-ecosystem-ribbon {
+    position: static;
+    transform: none;
+    margin: 0.5rem auto;
+  }
+
+  .rw-exp-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rw-exp-item {
+    min-height: 340px;
+  }
+
+  .rw-exp-item__desc {
+    max-height: 110px;
+    opacity: 0.92;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rw-about-hero__split {
+    grid-template-columns: 1fr 0.72fr;
+    gap: 0.75rem;
+  }
+
+  .rw-about-vertical-label {
+    display: none;
+  }
+
+  .rw-story-collage__main {
+    width: 92%;
+  }
+
+  .rw-story-collage__sub-2 {
+    display: none;
+  }
+
+  .rw-exp-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .rw-exp-item {
+    min-height: 300px;
+  }
+
+  .rw-eco-panel--rent,
+  .rw-eco-panel--resale {
+    border-radius: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rw-story-thread-path,
+  .rw-scroll-cue__line::after {
+    animation: none !important;
+    transition: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}

@@ -1,0 +1,628 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <title>ReWear â€” Wear More. Waste Less. | Clothing Rental &amp; Resale Marketplace</title>
+  <meta name="description"
+    content="Discover a more thoughtful way to dress. Rent something extraordinary, find pre-loved favourites, and give every garment another beautiful chapter with ReWear." />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ReWear Design System CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/navbar.css" />
+  <link rel="stylesheet" href="assets/css/cart.css" />
+  <link rel="stylesheet" href="assets/css/footer.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/section-shapes.css" />
+  <link rel="stylesheet" href="assets/css/philosophy.css" />
+  <link rel="stylesheet" href="assets/css/cta.css" />
+  <link rel="stylesheet" href="assets/css/showroom.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+  <link rel="stylesheet" href="assets/images/image-fallbacks.css" />
+
+  <!-- Apply saved theme & direction early -->
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/direction.js"></script>
+</head>
+
+<body>
+  <a href="#main-content" class="rw-skip-link">Skip to main content</a>
+
+  <!-- Reusable Navbar Component -->
+  <div id="rewear-navbar" data-root="./" data-active="home"></div>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         SECTION 1: HERO â€“ "Fashion, Reimagined."
+         =================================================================== -->
+    <section class="rw-hero" aria-labelledby="heroHeading">
+      <!-- Organic Background Shapes & Thread Lines -->
+      <div class="rw-hero__bg-shape rw-hero__bg-shape--blob rw-float-slow" aria-hidden="true"></div>
+      <div class="rw-hero__bg-shape rw-hero__bg-shape--pista-circle rw-parallax" data-speed="-0.06" aria-hidden="true">
+      </div>
+      <svg class="rw-hero__thread-svg" viewBox="0 0 1440 760" fill="none" aria-hidden="true">
+        <path d="M-60,520 C240,420 420,660 760,500 C1080,350 1240,180 1500,240" stroke="var(--rw-sage)"
+          stroke-width="1.35" class="rw-thread-animate" />
+        <path d="M900,-20 C940,210 1180,260 1460,480" stroke="var(--rw-pista)" stroke-width="1.2"
+          stroke-dasharray="6 6" />
+      </svg>
+
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-4 g-lg-5">
+          <!-- Editorial Copy -->
+          <div class="col-lg-6">
+            <span class="rw-eyebrow rw-stagger-1">A More Conscious Way to Dress</span>
+            <h1 id="heroHeading" class="rw-hero__title rw-stagger-2">
+              Fashion, Reimagined.
+              <span class="rw-title-sub">Style That Lives Beyond One Wear.</span>
+            </h1>
+            <p class="rw-hero__desc rw-stagger-3">
+              Discover a better way to experience fashion. Rent something special, find pre-loved favourites, and give
+              every piece another beautiful chapter.
+            </p>
+            <div class="rw-hero__actions rw-stagger-4">
+              <a href="#collection" class="rw-btn rw-btn--primary">
+                <span>Explore Collection</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </a>
+              <a href="#how-it-works" class="rw-btn rw-btn--secondary">
+                <span>Discover How It Works</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-down-right"></i></span>
+              </a>
+            </div>
+            <div class="rw-hero__pillars rw-stagger-5">
+              <div class="rw-hero__pillar-item">
+                <span class="rw-hero__pillar-dot" aria-hidden="true"></span>
+                <span>Curated Rental &amp; Resale</span>
+              </div>
+              <div class="rw-hero__pillar-item">
+                <span class="rw-hero__pillar-dot" aria-hidden="true"></span>
+                <span>Gender-Neutral Editorial Edit</span>
+              </div>
+              <div class="rw-hero__pillar-item">
+                <span class="rw-hero__pillar-dot" aria-hidden="true"></span>
+                <span>Carefully Cleaned &amp; Verified</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Asymmetric Visual Composition -->
+          <div class="col-lg-6">
+            <div class="rw-hero__stage">
+              <!-- Main Arched Editorial Image -->
+              <div class="rw-hero__main-frame rw-hero-reveal rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/3c/63/c0/3c63c01acc5e97def4b8e2029425707f.jpg"
+                  alt="Editorial model wearing a contemporary neutral beige fashion ensemble" class="rw-slow-zoom"
+                  loading="eager" />
+              </div>
+
+              <!-- Overlapping Secondary Menswear Card -->
+              <div class="rw-hero__secondary-frame rw-float-reverse rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/90/84/2d/90842d54680133ed229cdb6398f00061.jpg"
+                  alt="Men styled in tailored neutral blazers for contemporary occasions" loading="eager" />
+              </div>
+
+              <!-- Floating Fabric Labels -->
+              <div class="rw-fabric-tag rw-fabric-tag--top rw-float-slow">
+                <span class="rw-fabric-tag__badge" aria-hidden="true"><i class="bi bi-stars"></i></span>
+                <div>
+                  <span class="rw-fabric-tag__title">Rent or Own</span>
+                  <span class="rw-fabric-tag__sub">Flexible 4â€“7 day wear</span>
+                </div>
+              </div>
+
+              <div class="rw-fabric-tag rw-fabric-tag--bottom rw-float-reverse">
+                <span class="rw-fabric-tag__badge" aria-hidden="true"><i class="bi bi-recycle"></i></span>
+                <div>
+                  <span class="rw-fabric-tag__title">Circular Edit</span>
+                  <span class="rw-fabric-tag__sub">Contemporary &amp; Ethnic</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boundary A: Fabric Wave Transition (Hero Cream -> Philosophy Beige) -->
+    <div class="rw-divider rw-divider--double-wave" style="background-color: var(--rw-bg-primary);" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path class="rw-wave-front-beige" d="M0,64 C320,16 640,92 960,52 C1180,24 1340,68 1440,58 L1440,96 L0,96 Z" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 2: THE REWEAR PHILOSOPHY â€“ "Fashion Has More Than One Life"
+         =================================================================== -->
+    <section class="rw-philosophy" aria-labelledby="philosophyHeading">
+      <div class="rw-phil-bg-circle rw-float-slow" aria-hidden="true"></div>
+
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-4 g-lg-5">
+          <!-- Asymmetric Layered Visual Composition -->
+          <div class="col-lg-6 order-lg-2">
+            <div class="rw-phil-stage">
+              <div class="rw-phil-backdrop rw-float-slow" aria-hidden="true"></div>
+
+              <!-- Stitch-Inspired SVG Overlay -->
+              <svg class="rw-phil-stitch-svg rw-float-reverse" viewBox="0 0 170 170" aria-hidden="true">
+                <path d="M12,92 C12,32 58,12 128,16 C150,18 160,34 156,64" class="rw-thread-animate" />
+              </svg>
+
+              <!-- Main Organic-Framed Couple Editorial Photo -->
+              <div class="rw-phil-main-frame rw-fabric-reveal rw-folded-corner rw-img-fallback">
+                <img src="https://i.pinimg.com/1200x/32/e3/bc/32e3bc5aed57c76b41b5fca5be681f82.jpg"
+                  alt="Stylishly dressed man and woman wearing complementary neutral beige coats" class="rw-slow-zoom"
+                  loading="lazy" />
+              </div>
+
+              <!-- Overlapping Secondary Tailoring Detail Photo -->
+              <div class="rw-phil-detail-card rw-float-slow rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/ea/a3/a8/eaa3a88e5ad2ed4ff621b8cb66cfc908.jpg"
+                  alt="Close-up of tailored jacket lapel showing fine stitching lines" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Expressive Editorial Typography -->
+          <div class="col-lg-6 order-lg-1">
+            <div class="rw-phil-header rw-reveal">
+              <span class="rw-eyebrow">Our Way of Seeing Fashion</span>
+              <h2 id="philosophyHeading" class="rw-phil-title">
+                The ReWear <em>Philosophy</em>
+              </h2>
+              <p class="rw-phil-statement">
+                Good clothes deserve more than one story.
+              </p>
+              <p class="rw-lead mb-4">
+                We believe fashion becomes more meaningful when it is shared, rediscovered, and worn again. ReWear
+                brings rental and resale together to make every wardrobe a little more thoughtful.
+              </p>
+              <div class="rw-phil-tag">
+                <i class="bi bi-scissors" aria-hidden="true"></i>
+                <span>Fashion Has More Than One Life</span>
+              </div>
+              <div>
+                <a href="pages/about.html" class="rw-btn rw-btn--text">
+                  <span>Explore Our Philosophy</span>
+                  <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boundary A2: Fabric Wave + Stitched Curve (Philosophy Beige -> Collection Cream) -->
+    <div class="rw-divider rw-divider--double-wave" style="background-color: var(--rw-bg-secondary);"
+      aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path class="rw-wave-front-cream" d="M0,58 C280,14 580,86 920,46 C1160,18 1320,64 1440,54 L1440,96 L0,96 Z" />
+        <path class="rw-hem-stitch" d="M0,52 C280,8 580,80 920,40 C1160,12 1320,58 1440,48" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 3: EXPLORE THE COLLECTION â€“ "Find Your Next Favourite."
+         =================================================================== -->
+    <section id="collection" class="rw-section rw-section--cream" aria-labelledby="collectionHeading">
+      <div class="container">
+        <div class="row align-items-end mb-4 mb-lg-5 g-3">
+          <div class="col-lg-7 rw-reveal">
+            <span class="rw-eyebrow">Curated Categories</span>
+            <h2 id="collectionHeading" class="rw-section-title mb-2">
+              Find Your Next <em>Favourite.</em>
+            </h2>
+            <p class="rw-lead mb-0">
+              From everyday essentials to unforgettable occasion wear, discover styles for every mood and moment.
+            </p>
+          </div>
+          <div class="col-lg-5 text-lg-end rw-reveal" style="--rw-delay: 100ms;">
+            <a href="pages/collection.html" class="rw-btn rw-btn--secondary">
+              <span>Browse Full Archive</span>
+              <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial Category Grid -->
+        <div class="rw-category-grid">
+          <a href="pages/collection.html?category=womens" class="rw-cat-card rw-cat-card--womens rw-reveal">
+            <img src="https://i.pinimg.com/736x/b1/01/7a/b1017a07e2c6a779520dc90d3407ca1c.jpg"
+              alt="Women's Wear in neutral tailored outerwear" class="rw-cat-card__img" loading="lazy" />
+            <div class="rw-cat-card__overlay"></div>
+            <span class="rw-cat-card__label">Editorial Edit</span>
+            <h3 class="rw-cat-card__title">Women's Wear</h3>
+            <span class="rw-cat-card__link">Explore Edit <i class="bi bi-arrow-right"></i></span>
+          </a>
+
+          <a href="pages/collection.html?category=mens" class="rw-cat-card rw-cat-card--mens rw-reveal"
+            style="--rw-delay: 80ms;">
+            <img src="https://i.pinimg.com/1200x/b1/45/32/b1453201f9452235058ee76ee5cc03e0.jpg"
+              alt="Men's Wear featuring tailored linen suiting" class="rw-cat-card__img" loading="lazy" />
+            <div class="rw-cat-card__overlay"></div>
+            <span class="rw-cat-card__label">Tailored &amp; Linen</span>
+            <h3 class="rw-cat-card__title">Men's Wear</h3>
+            <span class="rw-cat-card__link">Explore Edit <i class="bi bi-arrow-right"></i></span>
+          </a>
+
+          <a href="pages/collection.html?category=ethnic" class="rw-cat-card rw-cat-card--ethnic rw-reveal"
+            style="--rw-delay: 140ms;">
+            <img src="https://i.pinimg.com/736x/0f/f6/77/0ff677fb52fb5696bf8da624226d6157.jpg"
+              alt="Traditional Indian ethnic wear portrait" class="rw-cat-card__img" loading="lazy" />
+            <div class="rw-cat-card__overlay"></div>
+            <span class="rw-cat-card__label">Festive Heritage</span>
+            <h3 class="rw-cat-card__title">Ethnic Wear</h3>
+            <span class="rw-cat-card__link">Explore Edit <i class="bi bi-arrow-right"></i></span>
+          </a>
+
+          <a href="pages/collection.html?category=casual" class="rw-cat-card rw-cat-card--casual rw-reveal"
+            style="--rw-delay: 180ms;">
+            <img src="https://i.pinimg.com/736x/1e/8e/6a/1e8e6ae2e26940015587e09a507cf1d7.jpg"
+              alt="Everyday casual neutral coats and relaxed separates" class="rw-cat-card__img" loading="lazy" />
+            <div class="rw-cat-card__overlay"></div>
+            <span class="rw-cat-card__label">Everyday Ease</span>
+            <h3 class="rw-cat-card__title">Casual Wear</h3>
+            <span class="rw-cat-card__link">Explore Edit <i class="bi bi-arrow-right"></i></span>
+          </a>
+
+          <a href="pages/collection.html?category=accessories" class="rw-cat-card rw-cat-card--accessories rw-reveal"
+            style="--rw-delay: 220ms;">
+            <img src="https://i.pinimg.com/736x/20/9d/5c/209d5cbfa37f9752d1a709195f15fdc7.jpg"
+              alt="Structured leather handbag and minimalist fashion accessories" class="rw-cat-card__img"
+              loading="lazy" />
+            <div class="rw-cat-card__overlay"></div>
+            <span class="rw-cat-card__label">Finishing Touches</span>
+            <h3 class="rw-cat-card__title">Accessories</h3>
+            <span class="rw-cat-card__link">Explore Bags &amp; Accents <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boundary B: Fabric Hem / Stitched Edge (Collection Cream -> Rent/Resell Beige) -->
+    <div class="rw-divider rw-divider--fabric-hem" style="background-color: var(--rw-bg-primary);" aria-hidden="true">
+      <svg viewBox="0 0 1440 92" preserveAspectRatio="none">
+        <path class="rw-hem-fill" d="M0,34 Q360,84 720,44 T1440,38 L1440,92 L0,92 Z" />
+        <path class="rw-hem-stitch" d="M0,42 Q360,92 720,52 T1440,46" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 4: RENT OR RESELL â€“ "One Wardrobe. More Possibilities."
+         =================================================================== -->
+    <section class="rw-section rw-section--beige" aria-labelledby="dualHeading">
+      <div class="container">
+        <div class="text-center mb-5 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">Two Ways to ReWear</span>
+          <h2 id="dualHeading" class="rw-section-title">
+            One Wardrobe. <em>More Possibilities.</em>
+          </h2>
+          <p class="rw-lead mx-auto">
+            Your next favourite outfit might be waiting to be rented or ready for a new home.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Panel A: Rent Your Style -->
+          <div class="col-lg-6 rw-reveal">
+            <div class="rw-dual-panel rw-dual-panel--rent rw-folded-corner">
+              <div>
+                <span class="rw-dual-panel__badge"><i class="bi bi-calendar-heart"></i> Panel A â€” Rental</span>
+                <h3 class="h2 mb-3">Rent Your Style</h3>
+                <p class="rw-dual-panel__desc mb-4">
+                  Find something extraordinary for a special occasion or refresh your everyday wardrobe without
+                  committing to ownership.
+                </p>
+                <a href="pages/rental.html" class="rw-btn rw-btn--primary">
+                  <span>Explore Rentals</span>
+                  <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                </a>
+              </div>
+              <div class="rw-dual-panel__img-wrap rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/09/a6/2b/09a62b53a7bdda289086381f4e343cb3.jpg"
+                  alt="Woman wearing a festive Indian saree available for occasion rental" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel B: Give It a New Home -->
+          <div class="col-lg-6 rw-reveal" style="--rw-delay: 120ms;">
+            <div class="rw-dual-panel rw-dual-panel--resale">
+              <div>
+                <span class="rw-dual-panel__badge"><i class="bi bi-bag-heart"></i> Panel B â€” Resale</span>
+                <h3 class="h2 mb-3">Give It a New Home</h3>
+                <p class="rw-dual-panel__desc mb-4">
+                  Discover pre-loved pieces or give your own beautiful clothing a second life through resale.
+                </p>
+                <a href="pages/resale.html" class="rw-btn rw-btn--light">
+                  <span>Explore Resale</span>
+                  <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                </a>
+              </div>
+              <div class="rw-dual-panel__img-wrap rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/de/3f/e9/de3fe9c0c161b7edc3bf1f7f02404757.jpg"
+                  alt="Curated pre-loved neutral garments in a modern resale boutique" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: EDITORIAL SHOWROOM â€“ Horizontal Clothing Rail
+         =================================================================== -->
+    <section class="rw-showroom" aria-labelledby="featuredHeading">
+      <div class="container">
+        <div class="rw-showroom__header rw-reveal">
+          <span class="rw-eyebrow justify-content-center">Editorial Showcase</span>
+          <h2 id="featuredHeading" class="rw-section-title mb-2">
+            Currently on Our <em>Style Radar.</em>
+          </h2>
+          <p class="rw-showroom__subtitle mb-0">
+            Hover or select a garment on the rail to preview
+          </p>
+        </div>
+
+        <!-- Horizontal Showroom Rail -->
+        <div class="rw-rail-stage" id="rwRailStage">
+          <div class="rw-rail-bar" aria-hidden="true"></div>
+          <div class="rw-rail-track" id="rwRailTrack" role="list" aria-label="Editorial Garment Rail">
+            <!-- Populated by assets/js/main.js -->
+          </div>
+        </div>
+
+        <!-- Selected Garment Info -->
+        <div class="rw-showroom-info" id="rwShowroomInfo" aria-live="polite">
+          <p class="rw-showroom-info__hint mb-0">Hover or tap any garment on the rail to explore</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boundary D: Organic Scalloped Edge (Featured Cream -> How ReWear Works Beige) -->
+    <div class="rw-divider rw-divider--scalloped" style="background-color: var(--rw-bg-primary);" aria-hidden="true">
+      <svg viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path class="rw-scallop-back"
+          d="M0,26 C180,62 300,62 480,26 C660,62 780,62 960,26 C1140,62 1260,62 1440,26 L1440,72 L0,72 Z" />
+        <path class="rw-scallop-front"
+          d="M0,38 C180,68 300,68 480,38 C660,68 780,68 960,38 C1140,68 1260,68 1440,38 L1440,72 L0,72 Z" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 6: HOW REWEAR WORKS â€“ "Good Style. Simple Steps."
+         =================================================================== -->
+    <section id="how-it-works" class="rw-section rw-section--beige" aria-labelledby="stepsHeading">
+      <div class="container">
+        <div class="text-center mb-5 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">Seamless Circular Journey</span>
+          <h2 id="stepsHeading" class="rw-section-title">
+            Good Style. <em>Simple Steps.</em>
+          </h2>
+        </div>
+
+        <div class="rw-journey">
+          <!-- Curved SVG Connecting Line (Desktop) -->
+          <svg class="rw-journey__connector" viewBox="0 0 900 90" fill="none" aria-hidden="true">
+            <path d="M40,45 C200,5 300,85 450,45 C600,5 700,85 860,45" stroke="var(--rw-sage)" stroke-width="1.6"
+              stroke-dasharray="7 7" />
+          </svg>
+
+          <div class="row g-4 rw-journey__steps">
+            <div class="col-lg-4 rw-reveal">
+              <div class="rw-step">
+                <div class="rw-step__circle">
+                  <span class="rw-step__num">01</span>
+                  <i class="bi bi-search-heart rw-step__icon" aria-hidden="true"></i>
+                </div>
+                <h3 class="rw-step__title">Discover Your Style</h3>
+                <p class="rw-step__desc">
+                  Browse a curated collection of clothing available for rental or resale.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 rw-reveal" style="--rw-delay: 120ms;">
+              <div class="rw-step">
+                <div class="rw-step__circle">
+                  <span class="rw-step__num">02</span>
+                  <i class="bi bi-handbag rw-step__icon" aria-hidden="true"></i>
+                </div>
+                <h3 class="rw-step__title">Choose Your Way</h3>
+                <p class="rw-step__desc">
+                  Rent a beautiful outfit for a selected duration or purchase a pre-loved piece.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 rw-reveal" style="--rw-delay: 240ms;">
+              <div class="rw-step">
+                <div class="rw-step__circle">
+                  <span class="rw-step__num">03</span>
+                  <i class="bi bi-arrow-repeat rw-step__icon" aria-hidden="true"></i>
+                </div>
+                <h3 class="rw-step__title">Wear It. Pass It On.</h3>
+                <p class="rw-step__desc">
+                  Enjoy your fashion experience and help keep clothing in circulation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-4 rw-reveal" style="--rw-delay: 280ms;">
+            <a href="pages/how-it-works.html" class="rw-btn rw-btn--primary">
+              <span>See How It Works</span>
+              <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boundary E: Single Dotted Stitch Divider (How ReWear Works Beige -> Impact Olive) -->
+    <div class="rw-divider--dotted-line" aria-hidden="true">
+      <span class="rw-dotted-line"></span>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 7: SUSTAINABILITY / BRAND IMPACT
+         =================================================================== -->
+    <section class="rw-section rw-section--olive" aria-labelledby="impactHeading">
+      <div class="rw-impact__wave rw-float-slow" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6 rw-reveal">
+            <span class="rw-eyebrow">Conscious Stewardship</span>
+            <h2 id="impactHeading" class="rw-section-title">
+              Better Fashion Begins With <em>Better Choices.</em>
+            </h2>
+            <p class="rw-lead mb-4">
+              We believe great style should not come at the expense of the planet. By extending the life of clothing
+              through rental and resale, we encourage a more thoughtful relationship with fashion.
+            </p>
+
+            <div class="d-grid gap-3">
+              <div class="rw-principle-card">
+                <span class="rw-principle-card__icon" aria-hidden="true"><i class="bi bi-hourglass-split"></i></span>
+                <div>
+                  <h3 class="h5 mb-1">Wear Longer</h3>
+                  <p class="mb-0 small" style="color: var(--rw-beige);">
+                    Give quality clothing more opportunities to be enjoyed.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rw-principle-card">
+                <span class="rw-principle-card__icon" aria-hidden="true"><i class="bi bi-people"></i></span>
+                <div>
+                  <h3 class="h5 mb-1">Share More</h3>
+                  <p class="mb-0 small" style="color: var(--rw-beige);">
+                    Make fashion accessible through rental.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rw-principle-card">
+                <span class="rw-principle-card__icon" aria-hidden="true"><i class="bi bi-leaf"></i></span>
+                <div>
+                  <h3 class="h5 mb-1">Waste Less</h3>
+                  <p class="mb-0 small" style="color: var(--rw-beige);">
+                    Encourage reuse and extend the life of garments.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 offset-lg-1 rw-reveal-scale">
+            <div class="rw-impact__img-frame rw-img-fallback">
+              <img
+                src="https://images.pexels.com/photos/18700120/pexels-photo-18700120.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                alt="Woman in traditional Indian attire surrounded by natural greenery" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 8: FINAL CTA â€“ Minimal Full-Width Editorial Banner
+         =================================================================== -->
+    <section class="rw-final-cta" aria-labelledby="finalCtaHeading">
+      <img src="https://i.pinimg.com/736x/77/dd/eb/77ddeb65e0089c19e2d5d1287e7a5818.jpg"
+        alt="Man and woman dressed in contemporary neutral outfits" class="rw-final-cta__bg" loading="lazy" />
+      <div class="rw-final-cta__overlay" aria-hidden="true"></div>
+
+      <div class="rw-final-cta__content">
+        <span class="rw-final-cta__label">The Next Chapter Starts Here</span>
+        <h2 id="finalCtaHeading" class="rw-final-cta__heading">
+          Your Wardrobe Has More Stories to Tell.
+        </h2>
+        <p class="rw-final-cta__text">
+          Discover, rent, and rewear fashion that deserves another story.
+        </p>
+        <a href="pages/collection.html" class="rw-btn rw-btn--light">
+          <span>Explore ReWear</span>
+          <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Quick-View Modal (Demo Details) -->
+  <div class="modal fade" id="rwProductModal" tabindex="-1" aria-labelledby="rwModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 rounded-4 overflow-hidden"
+        style="background-color: var(--rw-bg-primary); color: var(--rw-text-primary);">
+        <div class="row g-0">
+          <div class="col-md-5">
+            <img id="rwModalImg" src="" alt="" class="w-100 h-100 object-fit-cover" style="min-height: 300px;" />
+          </div>
+          <div class="col-md-7 p-4 p-lg-5 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span id="rwModalCat" class="rw-product-card__cat mb-0"></span>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <h3 id="rwModalTitle" class="h3 mb-2"></h3>
+              <span id="rwModalStatus" class="badge rounded-pill mb-3"
+                style="background: var(--rw-pista); color: var(--rw-olive);"></span>
+              <p id="rwModalNote" class="small mb-3" style="color: var(--rw-text-muted);"></p>
+              <p id="rwModalSizes" class="small fw-semibold mb-3"></p>
+
+              <div class="row g-2 p-3 rounded-3 mb-4"
+                style="background: var(--rw-bg-elevated); border: 1px solid var(--rw-border-subtle);">
+                <div class="col-6">
+                  <span class="rw-price-box__label">Rental Price</span>
+                  <span id="rwModalRent" class="rw-price-box__value"></span>
+                </div>
+                <div class="col-6">
+                  <span class="rw-price-box__label">Resale Price</span>
+                  <span id="rwModalResale" class="rw-price-box__value"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <a href="pages/product-details.html" class="rw-btn rw-btn--primary">
+                <span>Full Product Page</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Footer Component -->
+  <div id="rewear-footer" data-root="./"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ReWear Reusable Components & Scripts -->
+  <script src="components/navbar.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/fabric-animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

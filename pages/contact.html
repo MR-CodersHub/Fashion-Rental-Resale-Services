@@ -1,0 +1,360 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+  <title>Contact â€” ReWear | Wear More. Waste Less.</title>
+  <meta name="description" content="Get in touch with ReWear for rental questions, pre-loved resale enquiries, studio location, and office hours." />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ReWear Shared & Contact CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/navbar.css" />
+  <link rel="stylesheet" href="../assets/css/cart.css" />
+  <link rel="stylesheet" href="../assets/css/footer.css" />
+  <link rel="stylesheet" href="../assets/css/animations.css" />
+  <link rel="stylesheet" href="../assets/css/cta.css" />
+  <link rel="stylesheet" href="../assets/css/contact.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+
+  <!-- Apply saved theme & direction early -->
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/direction.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="rw-skip-link">Skip to main content</a>
+
+  <!-- Reusable Navbar Component -->
+  <div id="rewear-navbar" data-root="../" data-active="contact"></div>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         SECTION 1: EDITORIAL CONTACT HERO
+         =================================================================== -->
+    <section class="rw-contact-hero" aria-labelledby="contactHeroHeading">
+      <div class="rw-contact-hero__blob" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6">
+            <span class="rw-contact-hero__eyebrow rw-reveal">LET'S CONNECT</span>
+            <h1 id="contactHeroHeading" class="rw-contact-hero__title rw-reveal">
+              Every Good Conversation Starts <em>Somewhere.</em>
+            </h1>
+            <p class="rw-contact-hero__desc rw-reveal">
+              Questions about a piece, a rental, or your next ReWear discovery? We'd love to hear from you. Reach out and let's make it easier to keep great fashion moving.
+            </p>
+            <div class="d-flex flex-wrap align-items-center gap-3 rw-reveal">
+              <a href="#contact-form-section" class="rw-btn rw-btn--primary rw-scroll-to-form">
+                <span>Send Us a Message</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-down"></i></span>
+              </a>
+              <a href="#contact-location-section" class="rw-scroll-cue">
+                <span>Studio &amp; Hours</span>
+                <i class="bi bi-arrow-down-short fs-5" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <!-- Thread of Connection SVG Animation -->
+            <div class="rw-thread-connection" aria-hidden="true">
+              <svg viewBox="0 0 460 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="rw-thread-path" d="M12 46 C92 10, 165 66, 232 34 C300 4, 372 56, 446 22" />
+                <circle class="rw-thread-node rw-thread-node--1" cx="12" cy="46" r="5" />
+                <circle class="rw-thread-node rw-thread-node--2" cx="232" cy="34" r="5" />
+                <circle class="rw-thread-node rw-thread-node--3" cx="446" cy="22" r="5" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="col-lg-5 offset-lg-1">
+            <div class="rw-contact-hero__visual rw-reveal-scale">
+              <div class="rw-contact-hero__frame">
+                <img
+                  src="https://images.pexels.com/photos/6068955/pexels-photo-6068955.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Curated garments hanging on a minimal studio clothing rack"
+                />
+              </div>
+              <div class="rw-contact-hero__tag">
+                <span>Atelier &amp; Client Care</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 2: WAYS TO REACH REWEAR
+         =================================================================== -->
+    <section class="rw-contact-channels" aria-labelledby="channelsHeading">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 rw-reveal" style="max-width: 640px;">
+          <span class="rw-contact-hero__eyebrow">CONTACT CHANNELS</span>
+          <h2 id="channelsHeading" class="display-5 font-display fw-semibold mb-3" style="color: var(--rw-text-heading);">
+            Choose the Way That Works for You.
+          </h2>
+          <p class="mb-0" style="color: var(--rw-text-muted);">
+            Whether it's a quick question or a detailed enquiry, we're here to help you find the right way forward.
+          </p>
+        </div>
+
+        <div class="row g-4" id="rwContactPanels"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 3: MAIN CONTACT FORM (SPLIT-SCREEN)
+         =================================================================== -->
+    <section id="contact-form-section" class="rw-contact-form-sec" aria-labelledby="formHeading">
+      <div class="container">
+        <div class="rw-contact-split">
+          <div class="row g-0">
+            <!-- Left Editorial Image Panel -->
+            <div class="col-lg-5">
+              <div class="rw-contact-split__media">
+                <img
+                  src="https://images.pexels.com/photos/19481284/pexels-photo-19481284.jpeg?auto=compress&cs=tinysrgb&w=1000"
+                  alt="Editorial fashion studio portrait in neutral tones"
+                  class="rw-contact-split__bg"
+                  loading="lazy"
+                />
+                <div class="rw-contact-split__overlay" aria-hidden="true"></div>
+                <svg class="rw-contact-split__thread" viewBox="0 0 360 44" fill="none" aria-hidden="true">
+                  <path d="M4 26 C88 4, 180 42, 356 14" stroke="rgba(246, 240, 229, 0.55)" stroke-width="1.3" stroke-dasharray="5 5" />
+                </svg>
+                <span class="small text-uppercase fw-semibold mb-2" style="letter-spacing: 0.16em; color: var(--rw-pista);">We're Listening</span>
+                <p class="rw-contact-split__quote">Thoughtful style deserves thoughtful support.</p>
+                <p class="small mb-0" style="color: var(--rw-beige);">
+                  Ask about garment sizing, rental dates, pre-loved condition notes, or general platform guidance.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Interactive Form -->
+            <div class="col-lg-7">
+              <div class="rw-contact-split__body">
+                <span class="rw-contact-hero__eyebrow">DIRECT ENQUIRY</span>
+                <h2 id="formHeading" class="h2 font-display fw-semibold mb-2" style="color: var(--rw-text-heading);">
+                  Tell Us What's on Your Mind.
+                </h2>
+                <p class="small mb-4" style="color: var(--rw-text-muted);">
+                  Share a little about what you need, and we'll make sure your enquiry is directed to the right place.
+                </p>
+
+                <form id="rwContactForm" novalidate>
+                  <div id="rwContactFormAlert" class="rw-form-alert d-none" role="alert">
+                    Please complete all required fields with valid details before sending.
+                  </div>
+
+                  <div class="row g-3">
+                    <div class="col-12">
+                      <label class="rw-c-label" for="rwContactName">Name <span style="color: var(--rw-accent-primary);">*</span></label>
+                      <input type="text" class="rw-c-input" id="rwContactName" name="name" placeholder="Enter your full name." autocomplete="name" required />
+                      <div class="rw-c-err">Please enter your full name (at least 2 characters).</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label class="rw-c-label" for="rwContactEmail">Email <span style="color: var(--rw-accent-primary);">*</span></label>
+                      <input type="email" class="rw-c-input" id="rwContactEmail" name="email" placeholder="Enter your email address." autocomplete="email" required />
+                      <div class="rw-c-err">Please enter a valid email address.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label class="rw-c-label" for="rwContactPhone">Phone <span style="color: var(--rw-accent-primary);">*</span></label>
+                      <input type="tel" class="rw-c-input" id="rwContactPhone" name="phone" placeholder="Enter your phone number." autocomplete="tel" required />
+                      <div class="rw-c-err">Please enter a valid phone number (10 to 15 digits).</div>
+                    </div>
+
+                    <div class="col-12">
+                      <label class="rw-c-label" for="rwContactSubject">Subject <span style="color: var(--rw-accent-primary);">*</span></label>
+                      <select class="rw-c-input" id="rwContactSubject" name="subject" required>
+                        <option value="">Select a subject...</option>
+                      </select>
+                      <div class="rw-c-err">Please select a subject for your enquiry.</div>
+                    </div>
+
+                    <div class="col-12">
+                      <label class="rw-c-label" for="rwContactMessage">Message <span style="color: var(--rw-accent-primary);">*</span></label>
+                      <textarea class="rw-c-input" id="rwContactMessage" name="message" rows="4" placeholder="Tell us how we can help..." required></textarea>
+                      <div class="rw-c-err">Please enter your message (at least 10 characters).</div>
+                    </div>
+
+                    <div class="col-12 pt-2">
+                      <button type="submit" class="rw-btn rw-btn--primary" id="rwContactSubmitBtn">
+                        <span>Send Message</span>
+                        <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+
+                <!-- Demonstration Submission Success State -->
+                <div id="rwContactSuccess" class="rw-form-success-box d-none" aria-live="polite">
+                  <div class="rw-cart-empty__icon mb-3" aria-hidden="true"><i class="bi bi-check2"></i></div>
+                  <h3 class="h3 font-display mb-2" style="color: var(--rw-text-heading);">Thank You for Reaching Out!</h3>
+                  <p class="mb-3" style="color: var(--rw-text-muted);">
+                    Your message details have been captured in this demonstration. Connect the form to a real enquiry service to receive customer submissions.
+                  </p>
+                  <p class="small mb-4" id="rwContactSuccessMeta" style="color: var(--rw-text-heading);"></p>
+                  <button type="button" class="rw-btn rw-btn--outline" id="rwContactResetBtn">
+                    <span>Send Another Message</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 4: FIND OUR LOCATION (MAP MEETS EDITORIAL LAYOUT)
+         =================================================================== -->
+    <section id="contact-location-section" class="rw-location-sec" aria-labelledby="locationHeading">
+      <div class="container">
+        <div class="rw-location-wrap rw-reveal">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5 p-lg-3">
+              <span class="rw-contact-hero__eyebrow">FIND OUR LOCATION</span>
+              <h2 id="locationHeading" class="h2 font-display fw-semibold mb-2" style="color: var(--rw-text-heading);">
+                A Place to Connect.
+              </h2>
+              <p class="mb-4" style="color: var(--rw-text-muted);">
+                Find our studio location and plan your visit.
+              </p>
+
+              <div class="p-3 rounded-4 mb-3" style="background: var(--rw-bg-primary); border: 1px solid var(--rw-border-subtle);">
+                <h3 class="h5 font-display mb-1" id="rwLocStudioName" style="color: var(--rw-text-heading);">ReWear Studio</h3>
+                <p class="mb-2 small" id="rwLocAddress" style="color: var(--rw-text-primary);"></p>
+                <p class="mb-0 small fst-italic" id="rwLocDemoNote" style="color: var(--rw-text-muted);"></p>
+              </div>
+
+              <a href="#" target="_blank" rel="noopener noreferrer" class="rw-btn rw-btn--primary" id="rwGoogleMapsLink">
+                <span>Open in Google Maps</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+              </a>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="rw-map-frame">
+                <div class="rw-map-pin-badge">
+                  <span class="rw-map-pin-pulse" aria-hidden="true"></span>
+                  <span id="rwMapPinLabel">ReWear Studio â€¢ Peelamedu</span>
+                </div>
+                <iframe
+                  id="rwMapIframe"
+                  title="Map showing demonstration ReWear Studio area in Peelamedu, Coimbatore"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src=""
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: OFFICE HOURS AND BEST TIME TO REACH US
+         =================================================================== -->
+    <section class="rw-hours-sec" aria-labelledby="hoursHeading">
+      <div class="container">
+        <div class="row g-4 align-items-center justify-content-center">
+          <div class="col-lg-5 rw-reveal">
+            <span class="rw-contact-hero__eyebrow">STUDIO SCHEDULE</span>
+            <h2 id="hoursHeading" class="display-6 font-display fw-semibold mb-3" style="color: var(--rw-text-heading);">
+              We're Here When You Need Us.
+            </h2>
+            <p class="mb-3" style="color: var(--rw-text-muted);">
+              Plan a call, send a message, or check our regular studio schedule for rental and pre-loved assistance.
+            </p>
+            <div class="d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill" style="background: var(--rw-bg-elevated); border: 1px solid var(--rw-border-subtle);">
+              <i class="bi bi-clock" style="color: var(--rw-accent-primary);" aria-hidden="true"></i>
+              <span class="small fw-medium" id="rwHoursNote" style="color: var(--rw-text-heading);"></span>
+            </div>
+            <p class="small mt-3 mb-0 fst-italic" id="rwHoursDisclaimer" style="color: var(--rw-text-muted);"></p>
+          </div>
+
+          <div class="col-lg-6 offset-lg-1 rw-reveal">
+            <div class="rw-hours-card">
+              <div class="rw-hours-timeline" aria-hidden="true">
+                <div class="rw-hours-timeline__bar"></div>
+              </div>
+              <div id="rwScheduleRows" role="table" aria-label="Office Hours Timetable"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 6: CONNECT WITH US ON SOCIAL MEDIA
+         =================================================================== -->
+    <section class="rw-social-sec" aria-labelledby="socialHeading">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 rw-reveal" style="max-width: 620px;">
+          <span class="rw-contact-hero__eyebrow">COMMUNITY &amp; UPDATES</span>
+          <h2 id="socialHeading" class="display-6 font-display fw-semibold mb-3" style="color: var(--rw-text-heading);">
+            Stay Connected Beyond the Wardrobe.
+          </h2>
+          <p class="mb-0" style="color: var(--rw-text-muted);">
+            Follow ReWear for new discoveries, styling inspiration and updates from our fashion community.
+          </p>
+        </div>
+
+        <div class="row g-3 g-md-4" id="rwSocialGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 7: FINAL CTA (Exact Home 1 Background Image)
+         =================================================================== -->
+    <section class="rw-final-cta" aria-labelledby="contactCtaHeading">
+      <img
+        src="https://i.pinimg.com/736x/77/dd/eb/77ddeb65e0089c19e2d5d1287e7a5818.jpg"
+        alt="Man and woman dressed in contemporary neutral outfits"
+        class="rw-final-cta__bg"
+        loading="lazy"
+      />
+      <div class="rw-final-cta__overlay" aria-hidden="true"></div>
+
+      <div class="rw-final-cta__content">
+        <span class="rw-final-cta__label">WE'RE HERE TO HELP</span>
+        <h2 id="contactCtaHeading" class="rw-final-cta__heading">
+          Still Have Something to Ask?
+        </h2>
+        <p class="rw-final-cta__text">
+          Your next ReWear experience could start with a simple message. We're happy to hear from you.
+        </p>
+        <a href="#contact-form-section" class="rw-btn rw-btn--light rw-scroll-to-form">
+          <span>Get in Touch</span>
+          <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Component -->
+  <div id="rewear-footer" data-root="../"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ReWear Scripts -->
+  <script src="../components/navbar.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../components/footer.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/contact-data.js"></script>
+  <script src="../assets/js/contact.js"></script>
+</body>
+</html>

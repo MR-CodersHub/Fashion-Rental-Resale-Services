@@ -1,0 +1,221 @@
+/* ==========================================================================
+   ReWear – Fabric-Inspired Section Shapes & Boundary Transitions
+   ========================================================================== */
+
+/* Shared Divider Container */
+.rw-divider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.rw-divider svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* --------------------------------------------------------------------------
+   A. Double-Wave Section Transitions
+   -------------------------------------------------------------------------- */
+.rw-divider--double-wave {
+  height: clamp(54px, 7vw, 96px);
+  margin-top: -1px;
+}
+
+.rw-divider--double-wave svg {
+  height: 100%;
+}
+
+.rw-wave-back {
+  fill: var(--rw-pista);
+  opacity: 0.42;
+}
+
+.rw-wave-front-beige {
+  fill: var(--rw-bg-secondary);
+}
+
+.rw-wave-front-cream {
+  fill: var(--rw-bg-primary);
+}
+
+/* --------------------------------------------------------------------------
+   B. Fabric Hem / Stitched Edge
+   -------------------------------------------------------------------------- */
+.rw-divider--fabric-hem {
+  height: clamp(58px, 7vw, 92px);
+  margin-top: -1px;
+}
+
+.rw-divider--fabric-hem svg {
+  height: 100%;
+}
+
+.rw-hem-fill {
+  fill: var(--rw-bg-secondary);
+}
+
+.rw-hem-stitch {
+  fill: none;
+  stroke: var(--rw-sage);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 6;
+  stroke-linecap: round;
+  opacity: 0.72;
+}
+
+[data-theme="dark"] .rw-hem-stitch {
+  stroke: var(--rw-pista);
+}
+
+/* --------------------------------------------------------------------------
+   C. Folded Fabric Corner (Selective Panel Treatment)
+   -------------------------------------------------------------------------- */
+.rw-folded-corner {
+  position: relative;
+}
+
+.rw-folded-corner::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  inset-inline-end: 0;
+  width: clamp(46px, 5vw, 68px);
+  height: clamp(46px, 5vw, 68px);
+  background: linear-gradient(
+    225deg,
+    var(--rw-bg-secondary) 48%,
+    rgba(61, 73, 57, 0.14) 50%,
+    var(--rw-pista) 52%
+  );
+  border-bottom-left-radius: 16px;
+  box-shadow: -4px 6px 14px rgba(61, 73, 57, 0.14);
+  pointer-events: none;
+  z-index: 4;
+  transition: width 0.45s ease, height 0.45s ease;
+}
+
+[dir="rtl"] .rw-folded-corner::after {
+  background: linear-gradient(
+    135deg,
+    var(--rw-bg-secondary) 48%,
+    rgba(61, 73, 57, 0.14) 50%,
+    var(--rw-pista) 52%
+  );
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 16px;
+  box-shadow: 4px 6px 14px rgba(61, 73, 57, 0.14);
+}
+
+.rw-folded-corner--cream::after {
+  background: linear-gradient(
+    225deg,
+    var(--rw-bg-primary) 48%,
+    rgba(61, 73, 57, 0.16) 50%,
+    var(--rw-beige) 52%
+  );
+}
+
+[dir="rtl"] .rw-folded-corner--cream::after {
+  background: linear-gradient(
+    135deg,
+    var(--rw-bg-primary) 48%,
+    rgba(61, 73, 57, 0.16) 50%,
+    var(--rw-beige) 52%
+  );
+}
+
+/* --------------------------------------------------------------------------
+   D. Organic Scalloped Edge (Elongated, Soft Textile Curves)
+   -------------------------------------------------------------------------- */
+.rw-divider--scalloped {
+  height: clamp(44px, 5.5vw, 72px);
+  margin-top: -1px;
+}
+
+.rw-divider--scalloped svg {
+  height: 100%;
+}
+
+.rw-scallop-back {
+  fill: rgba(184, 203, 165, 0.28);
+}
+
+.rw-scallop-front {
+  fill: var(--rw-bg-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   E. Single Dotted Stitch Divider
+   -------------------------------------------------------------------------- */
+.rw-divider--dotted-line {
+  width: 100%;
+  padding-block: 1.25rem;
+  background: linear-gradient(180deg, var(--rw-bg-secondary) 0%, var(--rw-bg-dark) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.rw-dotted-line {
+  display: block;
+  width: 100%;
+  border-top: 2px dotted rgba(246, 240, 229, 0.45);
+}
+
+/* --------------------------------------------------------------------------
+   F. Diagonal Fabric Cut (Layered Angled Transition)
+   -------------------------------------------------------------------------- */
+.rw-divider--diagonal-cut {
+  height: clamp(64px, 8vw, 110px);
+  margin-top: -1px;
+}
+
+.rw-divider--diagonal-cut svg {
+  height: 100%;
+}
+
+.rw-diag-layer-1 {
+  fill: var(--rw-pista);
+  opacity: 0.35;
+}
+
+.rw-diag-layer-2 {
+  fill: var(--rw-bg-primary);
+}
+
+/* Subtle Stitch Motion Keyframes */
+@keyframes rwThreadDrift {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-24px);
+  }
+}
+
+@keyframes rwThreadDriftReverse {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(24px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rw-folded-corner::after {
+    width: 38px;
+    height: 38px;
+  }
+
+  .rw-thread-label {
+    font-size: 0.62rem;
+    padding: 0.3rem 0.75rem;
+  }
+}

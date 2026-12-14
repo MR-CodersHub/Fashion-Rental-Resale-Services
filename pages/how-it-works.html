@@ -1,0 +1,362 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+  <title>How It Works â€” ReWear | Wear More. Waste Less.</title>
+  <meta name="description"
+    content="Follow the ReWear customer journey from discovering curated styles to selecting a dress, completing checkout, and receiving your outfit." />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ReWear Shared & How It Works CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/navbar.css" />
+  <link rel="stylesheet" href="../assets/css/cart.css" />
+  <link rel="stylesheet" href="../assets/css/footer.css" />
+  <link rel="stylesheet" href="../assets/css/animations.css" />
+  <link rel="stylesheet" href="../assets/css/cta.css" />
+  <link rel="stylesheet" href="../assets/css/how-it-works.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+
+  <!-- Apply saved theme & direction early -->
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/direction.js"></script>
+</head>
+
+<body class="rw-htw-page">
+  <a href="#main-content" class="rw-skip-link">Skip to main content</a>
+
+  <!-- Reusable Navbar Component -->
+  <div id="rewear-navbar" data-root="../" data-active="how-it-works"></div>
+
+  <main id="main-content">
+    <!-- Journey Progress Navigation -->
+    <nav class="rw-htw-progress" id="rwHtwProgress" aria-label="Journey steps">
+      <button type="button" class="rw-htw-progress__item is-active" data-target="htw-step-01">
+        <span class="rw-htw-progress__dot">01</span>
+        <span class="rw-htw-progress__label">Discover</span>
+      </button>
+      <button type="button" class="rw-htw-progress__item" data-target="htw-step-02">
+        <span class="rw-htw-progress__dot">02</span>
+        <span class="rw-htw-progress__label">Select</span>
+      </button>
+      <button type="button" class="rw-htw-progress__item" data-target="htw-step-03">
+        <span class="rw-htw-progress__dot">03</span>
+        <span class="rw-htw-progress__label">Checkout</span>
+      </button>
+    </nav>
+
+    <!-- Persistent Transparent Character Layer (Desktop: Travels RIGHT -> LEFT -> RIGHT -> LEFT -> RIGHT) -->
+    <div class="rw-htw-char-overlay d-none d-lg-block" id="rwHtwCharOverlay" aria-hidden="true">
+      <div class="rw-htw-char-rig" id="rwHtwCharRig">
+        <div class="rw-htw-char-shadow"></div>
+      </div>
+    </div>
+
+    <div class="rw-htw-story-wrap" id="rwHtwStoryWrap">
+      <!-- Animated SVG Storyline -->
+      <div class="rw-htw-storyline" aria-hidden="true">
+        <svg viewBox="0 0 1200 3200" preserveAspectRatio="none" fill="none">
+          <path id="rwHtwThreadPath"
+            d="M860 220 C520 620, 260 880, 320 1240 C380 1600, 920 1760, 860 2120 C800 2480, 280 2640, 340 2960 C380 3100, 740 3150, 860 3180"
+            stroke="var(--rw-accent-primary)" stroke-width="2" stroke-dasharray="4200" stroke-dashoffset="4200" />
+        </svg>
+      </div>
+
+      <!-- =================================================================
+           SECTION 01: HERO / INTRODUCTION (Text LEFT, Character RIGHT)
+           ================================================================= -->
+      <section class="rw-htw-scene rw-htw-scene--hero" id="htw-hero" data-scene="hero" aria-labelledby="htwHeroHeading">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <span class="rw-htw-eyebrow rw-reveal">THE REWEAR JOURNEY</span>
+              <h1 id="htwHeroHeading" class="rw-htw-hero__title rw-reveal">
+                From Discovering to Rewearing. <em>It's That Simple.</em>
+              </h1>
+              <p class="rw-htw-desc rw-reveal">
+                Your next favourite outfit is just a few thoughtful steps away. Explore a wardrobe of possibilities,
+                choose how you want to experience fashion and let your next ReWear story begin.
+              </p>
+              <div class="rw-reveal">
+                <a href="#htw-step-01" class="rw-btn rw-btn--primary" id="rwHtwStartBtn">
+                  <span>Explore How It Works</span>
+                  <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-down"></i></span>
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-6 rw-htw-char-slot">
+              <img src="../assets/images/how-it-works/character/girl-standing.png"
+                alt="ReWear shopper standing naturally" class="rw-htw-mobile-char d-lg-none" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 02: STEP 01 â€“ DISCOVER (Single Cohesive Boutique Scene)
+           ================================================================= -->
+      <section class="rw-htw-scene rw-htw-scene--discover" id="htw-step-01" data-scene="discover"
+        aria-labelledby="htwStep1Heading">
+        <!-- Edge-to-Edge Boutique Interior Background -->
+        <div class="rw-discover-bg" aria-hidden="true">
+          <img src="https://i.pinimg.com/1200x/a7/5c/ff/a75cffcebe96d6a1cdbc80c9cd9c7b80.jpg" alt=""
+            class="rw-discover-bg__img" loading="lazy" />
+          <div class="rw-discover-bg__scrim"></div>
+        </div>
+
+        <!-- Enlarged Floor-Standing Boutique Rack with Side-View Dresses (Right beside Girl) -->
+        <div class="rw-discover-floor-rack d-none d-lg-flex" id="rwDiscoverFloorRack" aria-hidden="true">
+          <div class="rw-floor-rack__frame">
+            <div class="rw-floor-rack__top-rail"></div>
+            <div class="rw-floor-rack__post rw-floor-rack__post--left"></div>
+            <div class="rw-floor-rack__post rw-floor-rack__post--right"></div>
+            <div class="rw-floor-rack__base"></div>
+            <div class="rw-floor-rack__garments" id="rwDiscoverRack"></div>
+          </div>
+        </div>
+
+        <!-- Mobile / Tablet Girl + Side-View Rack -->
+        <div class="rw-discover-mobile-stage d-lg-none">
+          <img src="../assets/images/how-it-works/character/girl-searching.png"
+            alt="ReWear shopper searching through dresses on a clothing rack" class="rw-discover-mobile-girl"
+            loading="lazy" />
+          <div class="rw-discover-mobile-rack" id="rwDiscoverRackMobile" aria-hidden="true"></div>
+        </div>
+
+        <!-- Single Floating Glass Content Card on the Right -->
+        <div class="rw-discover-float-card rw-reveal">
+          <span class="rw-htw-step-badge">01 / DISCOVER</span>
+          <h2 id="htwStep1Heading" class="rw-htw-title">Find the Pieces That Feel Like You.</h2>
+          <p class="rw-htw-desc">
+            Explore a thoughtfully curated wardrobe of clothing and accessories. From everyday favourites to
+            special-occasion outfits, discover styles that match your personality, mood and moment.
+          </p>
+
+          <div class="rw-htw-pills" id="rwHtwExplorePills"></div>
+          <p class="small mb-0" style="color: var(--rw-text-muted);">
+            Whether you're looking for something new to wear for an occasion or a timeless piece to add to your
+            wardrobe, ReWear gives you more ways to discover fashion.
+          </p>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 03: STEP 02 â€“ SELECT (Stand & Text LEFT, Character RIGHT)
+           ================================================================= -->
+      <section class="rw-htw-scene rw-htw-scene--select" id="htw-step-02" data-scene="select"
+        aria-labelledby="htwStep2Heading">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <div class="rw-boutique-card rw-reveal">
+                <span class="rw-htw-step-badge">02 / SELECT</span>
+                <h2 id="htwStep2Heading" class="rw-htw-title">Choose What Makes You Feel Your Best.</h2>
+                <p class="rw-htw-desc">
+                  Found something you love? Choose how you want to experience it. Enjoy a beautiful outfit for a special
+                  moment or give a pre-loved piece a permanent place in your wardrobe.
+                </p>
+
+                <!-- Dress Stand Highlight -->
+                <div class="rw-rack-stage" aria-hidden="true">
+                  <div class="rw-rack-rod"></div>
+                  <div class="rw-rack-garments" id="rwSelectRack"></div>
+                </div>
+
+                <!-- Rent & Resale Editorial Pathways -->
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="rw-pathway-panel rw-pathway-panel--rent">
+                      <div>
+                        <span class="small fw-bold text-uppercase"
+                          style="letter-spacing: 0.1em; color: var(--rw-accent-primary);">RENT â€” Wear It Your Way</span>
+                        <p class="small mt-2 mb-0" style="color: var(--rw-text-muted);">
+                          Choose an outfit for an occasion or a fresh style experience without committing to permanent
+                          ownership.
+                        </p>
+                      </div>
+                      <a href="rental.html" class="rw-btn rw-btn--primary w-100 justify-content-between">
+                        <span>Explore Rentals</span>
+                        <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="rw-pathway-panel rw-pathway-panel--resale">
+                      <div>
+                        <span class="small fw-bold text-uppercase"
+                          style="letter-spacing: 0.1em; color: var(--rw-accent-primary);">RESALE â€” Give It Another
+                          Story</span>
+                        <p class="small mt-2 mb-0" style="color: var(--rw-text-muted);">
+                          Discover pre-loved fashion and make a beautiful garment part of your own collection.
+                        </p>
+                      </div>
+                      <a href="resale.html" class="rw-btn rw-btn--outline w-100 justify-content-between">
+                        <span>Explore Resale</span>
+                        <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5 rw-htw-char-slot">
+              <img src="../assets/images/how-it-works/character/girl-holding-dress.png"
+                alt="ReWear shopper holding her selected sage-green pleated midi dress"
+                class="rw-htw-mobile-char d-lg-none" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 04: STEP 03 â€“ BILLING / CHECKOUT (Single Full-Background Scene)
+           ================================================================= -->
+      <section class="rw-htw-scene rw-htw-scene--checkout" id="htw-step-03" data-scene="checkout"
+        aria-labelledby="htwStep3Heading">
+        <!-- Edge-to-Edge Boutique Billing Counter Background -->
+        <div class="rw-checkout-bg" aria-hidden="true">
+          <img src="../assets/images/how-it-works/scenes/boutique-checkout.jpg" alt=""
+            class="rw-checkout-bg__img" loading="lazy" />
+          <div class="rw-checkout-bg__scrim"></div>
+        </div>
+
+        <!-- Integrated Counter Placement of Selected Dress (Beside Girl on Left) -->
+        <div class="rw-checkout-counter-prop d-none d-lg-flex" aria-hidden="true">
+          <div class="rw-counter-dress-wrap">
+            <img src="../assets/images/showroom/dress-front.png" alt="Selected Sage Pleated Midi Dress on billing counter"
+              class="rw-counter-dress-img" loading="lazy" />
+            <div class="rw-counter-summary-tag">
+              <span class="rw-counter-summary-tag__eyebrow"><i class="bi bi-bag-check me-1"></i>Demo Order Summary</span>
+              <span class="rw-counter-summary-tag__item">Sage Pleated Midi Dress â€¢ Size Selected</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile / Tablet Cohesive Girl + Counter Dress -->
+        <div class="rw-checkout-mobile-stage d-lg-none">
+          <img src="../assets/images/how-it-works/character/girl-billing.png"
+            alt="ReWear shopper at the boutique billing counter with a shopping bag" class="rw-checkout-mobile-girl"
+            loading="lazy" />
+          <img src="../assets/images/showroom/dress-front.png"
+            alt="Selected Sage Pleated Midi Dress" class="rw-checkout-mobile-dress" loading="lazy" />
+        </div>
+
+        <!-- Single Floating Glass Content Card on the Right -->
+        <div class="rw-checkout-float-card rw-reveal">
+          <span class="rw-htw-step-badge">03 / CHECKOUT</span>
+          <h2 id="htwStep3Heading" class="rw-htw-title">Your Choice, Ready for Its Next Chapter.</h2>
+          <p class="rw-htw-desc">
+            Once you've made your selection, review the details, confirm your required information and complete the checkout process. Your next fashion experience is getting closer.
+          </p>
+
+          <div class="rw-htw-steps-grid">
+            <div class="rw-htw-step-mini">
+              <h3>Review Your Selection</h3>
+              <p>Check the garment, size and relevant rental or resale details.</p>
+            </div>
+            <div class="rw-htw-step-mini">
+              <h3>Add to Cart</h3>
+              <p>Keep your selected fashion pieces together in your cart.</p>
+            </div>
+            <div class="rw-htw-step-mini">
+              <h3>Enter Your Details</h3>
+              <p>Provide the necessary contact and delivery information.</p>
+            </div>
+            <div class="rw-htw-step-mini">
+              <h3>Complete Checkout</h3>
+              <p>Review your order summary and proceed through the checkout journey.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           FINAL SCENE: DELIVERY (Text LEFT, Character Receiving Package RIGHT)
+           ================================================================= -->
+      <section class="rw-htw-scene rw-htw-scene--delivery" id="htw-delivery" data-scene="delivery"
+        aria-labelledby="htwDeliveryHeading">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="rw-boutique-card rw-reveal">
+                <span class="rw-htw-eyebrow">DELIVERY MOMENT</span>
+                <h2 id="htwDeliveryHeading" class="rw-htw-title">Good Style Is on Its Way.</h2>
+                <p class="rw-htw-desc">
+                  Your ReWear selection is ready for its next chapter. Discover more, wear what you love and let every
+                  garment have another story to tell.
+                </p>
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                  <a href="collection.html" class="rw-btn rw-btn--primary">
+                    <span>Explore the Collection</span>
+                    <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+                  </a>
+                  <a href="../index.html" class="rw-btn rw-btn--outline">
+                    <span>Back to Home</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 rw-htw-char-slot">
+              <img src="../assets/images/how-it-works/character/girl-receiving.png"
+                alt="ReWear shopper smiling while receiving her ReWear package" class="rw-htw-mobile-char d-lg-none"
+                loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================
+         FINAL CTA (Exact Home 1 Background Image)
+         =================================================================== -->
+    <section class="rw-final-cta" aria-labelledby="htwCtaHeading">
+      <img src="https://i.pinimg.com/736x/77/dd/eb/77ddeb65e0089c19e2d5d1287e7a5818.jpg"
+        alt="Man and woman dressed in contemporary neutral outfits" class="rw-final-cta__bg" loading="lazy" />
+      <div class="rw-final-cta__overlay" aria-hidden="true"></div>
+
+      <div class="rw-final-cta__content">
+        <span class="rw-final-cta__label">THE NEXT CHAPTER STARTS HERE</span>
+        <h2 id="htwCtaHeading" class="rw-final-cta__heading">
+          Your Wardrobe Has More Stories to Tell.
+        </h2>
+        <p class="rw-final-cta__text">
+          Discover, rent, and rewear fashion that deserves another story.
+        </p>
+        <a href="collection.html" class="rw-btn rw-btn--light">
+          <span>Explore ReWear</span>
+          <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Component -->
+  <div id="rewear-footer" data-root="../"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ReWear Scripts -->
+  <script src="../components/navbar.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../components/footer.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/how-it-works-data.js"></script>
+  <script src="../assets/js/how-it-works-animation.js"></script>
+  <script src="../assets/js/how-it-works.js"></script>
+</body>
+
+</html>

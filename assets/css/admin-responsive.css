@@ -1,0 +1,54 @@
+/* ==========================================================================
+   ReWear Admin Dashboard – Responsive Rules (320px to Large Desktop)
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+  .rw-admin-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    transform: translateX(-105%);
+    width: 268px !important;
+  }
+
+  [dir="rtl"] .rw-admin-sidebar {
+    left: auto;
+    right: 0;
+    transform: translateX(105%);
+  }
+
+  .rw-admin-shell.is-mobile-open .rw-admin-sidebar {
+    transform: translateX(0);
+  }
+
+  .rw-admin-header {
+    padding: 0.8rem 1rem;
+  }
+
+  .rw-admin-search {
+    display: none;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rw-admin-page-title {
+    font-size: 1.12rem;
+  }
+
+  .rw-admin-content {
+    padding: 1rem 0.85rem;
+  }
+
+  .rw-chart-bars {
+    gap: 0.35rem;
+  }
+
+  .rw-chart-bar {
+    width: 10px;
+  }
+
+  .rw-admin-header__right {
+    gap: 0.4rem;
+  }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+  <title>Sign In â€” ReWear | Wear More. Waste Less.</title>
+  <meta name="description" content="Sign in to your ReWear account to explore curated fashion rentals and pre-loved pieces." />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ReWear Shared & Auth CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/auth.css" />
+
+  <!-- Apply saved theme & direction early -->
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/direction.js"></script>
+</head>
+<body class="rw-auth-body" data-auth-mode="login">
+  <!-- Floating Top Bar (No Navbar) -->
+  <div class="rw-auth-topbar">
+    <a href="../index.html" class="rw-auth-back">
+      <i class="bi bi-arrow-left" aria-hidden="true"></i>
+      <span>Back to Home</span>
+    </a>
+    <button type="button" class="rw-icon-toggle" id="rwAuthThemeToggle" aria-label="Toggle light or dark theme" title="Toggle Light / Dark Mode">
+      <i class="bi bi-moon-stars" id="rwAuthThemeIcon"></i>
+    </button>
+  </div>
+
+  <main class="rw-auth-shell" id="rwAuthShell">
+    <!-- Left: Editorial Fashion Visual -->
+    <section class="rw-auth-media" aria-label="ReWear Editorial Visual">
+      <div class="rw-auth-media__curtain">
+        <img id="rwAuthMediaImg" src="" alt="" class="rw-auth-media__img" />
+      </div>
+      <div class="rw-auth-media__overlay" aria-hidden="true"></div>
+      <svg class="rw-auth-thread" viewBox="0 0 420 60" fill="none" aria-hidden="true">
+        <path d="M6 34 C98 4, 210 56, 412 18" stroke="rgba(246, 240, 229, 0.5)" stroke-width="1.2" stroke-dasharray="5 5" />
+      </svg>
+      <span class="rw-auth-orb rw-auth-orb--1" aria-hidden="true"></span>
+      <span class="rw-auth-orb rw-auth-orb--2" aria-hidden="true"></span>
+
+      <div class="rw-auth-media__content">
+        <span class="rw-auth-garment-tag" id="rwAuthTag">WARDROBE ACCESS</span>
+        <p class="rw-auth-media__quote">Welcome Back to Your Wardrobe.</p>
+        <p class="rw-auth-media__caption" id="rwAuthCaption"></p>
+      </div>
+    </section>
+
+    <!-- Right: Login Card -->
+    <section class="rw-auth-pane" aria-labelledby="loginHeading">
+      <div class="rw-auth-card">
+        <div class="rw-auth-brand">
+          <img src="../assets/images/logo.png" alt="" width="32" height="32" style="border-radius:50%;object-fit:cover;" />
+          <span>ReWear</span>
+        </div>
+        <h1 id="loginHeading" class="rw-auth-title">Welcome Back.</h1>
+        <p class="rw-auth-subtitle">Your next favourite look is just a step away.</p>
+
+        <form id="rwLoginForm" novalidate>
+          <div class="rw-auth-field">
+            <label class="rw-auth-label" for="rwLoginEmail">Email Address</label>
+            <input type="email" class="rw-auth-input" id="rwLoginEmail" placeholder="you@example.com" autocomplete="email" required />
+            <div class="rw-auth-err" id="errLoginEmail">Please enter a valid email address.</div>
+          </div>
+
+          <div class="rw-auth-field">
+            <label class="rw-auth-label" for="rwLoginPassword">Password</label>
+            <div class="rw-auth-input-wrap">
+              <input type="password" class="rw-auth-input rw-auth-input--pw" id="rwLoginPassword" placeholder="Enter your password" autocomplete="current-password" required />
+              <button type="button" class="rw-auth-pw-toggle" data-target="rwLoginPassword" aria-label="Show password">
+                <i class="bi bi-eye" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="rw-auth-err" id="errLoginPassword">Password must be at least 6 characters.</div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="rwRememberMe" />
+              <label class="form-check-label small" for="rwRememberMe">Remember Me</label>
+            </div>
+            <a href="#" class="small rw-auth-link" id="rwForgotPasswordLink">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="rw-btn rw-btn--primary w-100 justify-content-between" id="rwLoginSubmitBtn">
+            <span>Sign In</span>
+            <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+          </button>
+        </form>
+
+        <div id="rwAuthStatus" class="rw-auth-status d-none" role="status" aria-live="polite"></div>
+
+        <div class="rw-auth-divider"><span>OR CONTINUE WITH</span></div>
+
+        <button type="button" class="rw-google-btn" id="rwGoogleAuthBtn">
+          <i class="bi bi-google" aria-hidden="true"></i>
+          <span>Continue with Google</span>
+        </button>
+
+        <div class="rw-auth-socials" id="rwAuthSocials" aria-label="ReWear social links"></div>
+
+        <p class="text-center small mt-4 mb-0" style="color: var(--rw-text-muted);">
+          New to ReWear?
+          <a href="signup.html" class="rw-auth-link rw-auth-switch-link">Create an Account</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/js/auth-data.js"></script>
+  <script src="../assets/js/auth.js"></script>
+</body>
+</html>

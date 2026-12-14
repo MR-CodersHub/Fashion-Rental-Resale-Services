@@ -1,0 +1,172 @@
+/* ==========================================================================
+   ReWear – Editorial Animation System
+   Slow, luxury-campaign motion language with prefers-reduced-motion support
+   ========================================================================== */
+
+/* Keyframes */
+@keyframes rwSlowZoom {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.055);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes rwFloatSlow {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-12px) translateX(4px);
+  }
+}
+
+@keyframes rwFloatReverse {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(10px) translateX(-5px);
+  }
+}
+
+@keyframes rwSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rwHeroReveal {
+  0% {
+    opacity: 0;
+    clip-path: inset(10% 0 0 0 round 210px 210px 28px 28px);
+    transform: translateY(18px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 210px 210px 28px 28px);
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes rwFadeUpIn {
+  0% {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rwThreadPulse {
+  0%, 100% {
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dashoffset: 32;
+  }
+}
+
+/* Hero Cinematic Animations */
+.rw-hero-reveal {
+  animation: rwHeroReveal 1.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.rw-slow-zoom {
+  animation: rwSlowZoom 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+.rw-float-slow {
+  animation: rwFloatSlow 8.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.rw-float-reverse {
+  animation: rwFloatReverse 9.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.rw-spin-slow {
+  animation: rwSpinSlow 28s linear infinite;
+}
+
+.rw-thread-animate {
+  stroke-dasharray: 10 8;
+  animation: rwThreadPulse 14s linear infinite;
+}
+
+/* Staggered Hero Text Entrance */
+.rw-stagger-1 {
+  animation: rwFadeUpIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+.rw-stagger-2 {
+  animation: rwFadeUpIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
+}
+.rw-stagger-3 {
+  animation: rwFadeUpIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+}
+.rw-stagger-4 {
+  animation: rwFadeUpIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+}
+.rw-stagger-5 {
+  animation: rwFadeUpIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.7s both;
+}
+
+/* Scroll-Triggered Reveal Classes */
+.rw-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--rw-delay, 0ms);
+}
+
+.rw-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.rw-reveal-scale {
+  opacity: 0;
+  transform: scale(0.95) translateY(20px);
+  transition: opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1), transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--rw-delay, 0ms);
+}
+
+.rw-reveal-scale.is-visible {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* Parallax Layer */
+.rw-parallax {
+  transition: transform 0.25s ease-out;
+  will-change: transform;
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .rw-reveal,
+  .rw-reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

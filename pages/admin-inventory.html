@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+  <title>Inventory â€” ReWear Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css" />
+  <link rel="stylesheet" href="../assets/css/admin-responsive.css" />
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/direction.js"></script>
+</head>
+<body class="rw-admin-body" data-admin-page="inventory">
+  <div class="rw-admin-backdrop" id="rwAdminBackdrop"></div>
+  <div class="rw-admin-shell" id="rwAdminShell">
+    <aside class="rw-admin-sidebar" id="rwAdminSidebarMount" aria-label="Admin Sidebar"></aside>
+    <div class="rw-admin-main">
+      <header class="rw-admin-header" id="rwAdminHeaderMount"></header>
+      <main class="rw-admin-content">
+        <div class="rw-admin-banner">
+          <div>
+            <h2 class="rw-admin-greeting">Inventory</h2>
+            <p class="mb-0 small" style="color:var(--rw-text-muted);">Monitor stock levels, rented units, and reservations consistently.</p>
+          </div>
+          <span class="rw-admin-demo-pill"><i class="bi bi-info-circle"></i> Demonstration Stock</span>
+        </div>
+
+        <section class="rw-admin-panel">
+          <div class="rw-filter-bar">
+            <input type="search" class="rw-admin-input" id="rwInvSearch" data-page-search placeholder="Search inventory ID or garment..." />
+            <select class="rw-admin-select" id="rwInvStatus">
+              <option value="all">All Statuses</option>
+              <option>Available</option><option>Low Stock</option><option>Fully Rented</option><option>Reserved</option><option>Unavailable</option>
+            </select>
+          </div>
+          <div class="rw-admin-table-wrap">
+            <table class="rw-admin-table">
+              <thead><tr><th>Garment</th><th>Category</th><th>Size</th><th>Condition</th><th>Total</th><th>Available</th><th>Rented</th><th>Reserved</th><th>Status</th><th>Action</th></tr></thead>
+              <tbody id="rwInvBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/admin-data.js"></script>
+  <script src="../assets/js/admin-components.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>

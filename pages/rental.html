@@ -1,0 +1,611 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="../assets/images/logo.png" />
+  <title>Rental Marketplace â€” ReWear | Wear More. Waste Less.</title>
+  <meta name="description"
+    content="A new look, without a long-term commitment. Discover curated outfits to rent by occasion, category, and flexible duration on ReWear." />
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ReWear Shared & Rental CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/navbar.css" />
+  <link rel="stylesheet" href="../assets/css/cart.css" />
+  <link rel="stylesheet" href="../assets/css/footer.css" />
+  <link rel="stylesheet" href="../assets/css/animations.css" />
+  <link rel="stylesheet" href="../assets/css/section-shapes.css" />
+  <link rel="stylesheet" href="../assets/css/cta.css" />
+  <link rel="stylesheet" href="../assets/css/collection.css" />
+  <link rel="stylesheet" href="../assets/css/rental-wardrobe.css" />
+  <link rel="stylesheet" href="../assets/css/rent.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+  <link rel="stylesheet" href="../assets/images/image-fallbacks.css" />
+
+  <!-- Apply saved theme & direction early -->
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/direction.js"></script>
+</head>
+
+<body>
+  <a href="#main-content" class="rw-skip-link">Skip to main content</a>
+
+  <!-- Reusable Navbar Component -->
+  <div id="rewear-navbar" data-root="../" data-active="rent"></div>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         SECTION 1: EDITORIAL RENTAL HERO
+         =================================================================== -->
+    <section class="rw-rent-hero" aria-labelledby="rentHeroHeading">
+      <div class="rw-hero__bg-shape rw-hero__bg-shape--blob rw-float-slow" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 2;">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <span class="rw-eyebrow rw-stagger-1">Rental Marketplace</span>
+            <h1 id="rentHeroHeading" class="rw-rent-hero__title rw-stagger-2">
+              A New Look, Without a <em>Long-Term Commitment.</em>
+            </h1>
+            <p class="rw-lead mb-4 rw-stagger-3">
+              Discover pieces worth wearing, choose how long you need them, and enjoy more fashion with less wardrobe
+              commitment.
+            </p>
+            <div class="d-flex flex-wrap gap-3 rw-stagger-4">
+              <a href="#rental-collection" class="rw-btn rw-btn--primary">
+                <span>Explore Rental Collection</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </a>
+              <a href="#how-rental-works" class="rw-btn rw-btn--secondary">
+                <span>How Renting Works</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-down-right"></i></span>
+              </a>
+            </div>
+            <div class="rw-scroll-cue mt-4 rw-stagger-5">
+              <span class="rw-scroll-cue__line" aria-hidden="true"></span>
+              <span>3 â€“ 15 Day Flexible Rental Windows</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="rw-rent-hero__visual">
+              <div class="rw-rent-hero__frame rw-img-fallback">
+                <img src="https://i.pinimg.com/736x/18/5e/db/185edb02618a93f26234df1f4db7246b.jpg"
+                  alt="Editorial model in tailored sandstone-tan suit available for rental" class="rw-slow-zoom"
+                  loading="eager" />
+              </div>
+              <div class="rw-rent-hero__pill rw-float-slow">
+                <span class="d-block small fw-bold" style="color: var(--rw-text-heading);">Occasion &amp;
+                  Everyday</span>
+                <span class="d-block" style="font-size: 0.72rem; color: var(--rw-text-muted);">Flexible 3â€“15 day
+                  wear</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 2: RENTAL DISCOVERY / CHOOSE YOUR OCCASION
+         =================================================================== -->
+    <section class="rw-section rw-section--cream pt-0" aria-labelledby="occasionHeading">
+      <div class="container">
+        <div class="text-center mb-4 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">Occasion Discovery</span>
+          <h2 id="occasionHeading" class="rw-section-title">
+            Find the Right Look for the <em>Moment.</em>
+          </h2>
+        </div>
+
+        <div class="rw-occasion-strip" id="rwOccasionTabs" role="tablist" aria-label="Occasion categories"></div>
+
+        <div class="rw-occasion-stage rw-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="rw-occasion-img rw-img-fallback">
+                <img id="rwOccasionImg" src="" alt="" loading="lazy" />
+              </div>
+            </div>
+            <div class="col-lg-6 ps-lg-4">
+              <span class="rw-eyebrow">Curated for the Occasion</span>
+              <h3 id="rwOccasionTitle" class="h2 mb-3"></h3>
+              <p id="rwOccasionDesc" class="rw-lead mb-4"></p>
+              <button type="button" class="rw-btn rw-btn--primary" id="rwOccasionFilterBtn">
+                <span>View Matching Rentals</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Double-Wave Divider -->
+    <div class="rw-divider rw-divider--double-wave" style="background-color: var(--rw-bg-primary);" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path class="rw-wave-front-beige" d="M0,62 C340,14 680,90 1020,46 C1220,20 1340,60 1440,54 L1440,96 L0,96 Z" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 3: INTERACTIVE RENTAL WARDROBE (ROTATING DIGITAL WARDROBE)
+         =================================================================== -->
+    <section id="rental-wardrobe" class="rw-wardrobe-section" aria-labelledby="wardrobeHeading">
+      <div class="container">
+        <div class="text-center mb-4 mb-lg-5 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">Interactive Rental Wardrobe</span>
+          <h2 id="wardrobeHeading" class="rw-section-title">
+            Your Next Favourite Look Is <em>Waiting.</em>
+          </h2>
+          <p id="rwWardrobeSubtitle" class="rw-lead mx-auto mb-0"></p>
+        </div>
+
+        <div class="rw-wardrobe-shell">
+          <div class="rw-wardrobe-grid">
+            <!-- Left: Category Selector -->
+            <div class="rw-wardrobe-cats" id="rwWardrobeCats" aria-label="Wardrobe categories"></div>
+
+            <!-- Center: Featured Outfit Model -->
+            <div class="rw-wardrobe-center">
+              <div class="rw-wardrobe-model-frame rw-img-fallback" id="rwWardrobeModelFrame">
+                <img id="rwWardrobeModelImg" src="" alt="" loading="eager" />
+              </div>
+            </div>
+
+            <!-- Right: Exact Matched Garment Info -->
+            <div class="rw-wardrobe-detail" id="rwWardrobeDetail" aria-live="polite"></div>
+          </div>
+
+          <!-- Bottom: Rotating Rack Thumbnails -->
+          <div class="rw-wardrobe-rack" id="rwWardrobeRack" aria-label="Select outfit from rack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fabric Hem Divider -->
+    <div class="rw-divider rw-divider--fabric-hem" style="background-color: var(--rw-bg-secondary);" aria-hidden="true">
+      <svg viewBox="0 0 1440 92" preserveAspectRatio="none">
+        <path style="fill: var(--rw-bg-primary);" d="M0,34 Q360,84 720,44 T1440,38 L1440,92 L0,92 Z" />
+        <path class="rw-hem-stitch" d="M0,42 Q360,92 720,52 T1440,46" />
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         SECTION 4: EXPLORE THE RENTAL COLLECTION
+         =================================================================== -->
+    <section id="rental-collection" class="rw-section rw-section--cream" aria-labelledby="rentColHeading">
+      <div class="container">
+        <div class="row align-items-end mb-4 g-3">
+          <div class="col-lg-7 rw-reveal">
+            <span class="rw-eyebrow">Rental Catalogue</span>
+            <h2 id="rentColHeading" class="rw-section-title mb-2">
+              Explore Pieces Made to Be <em>Worn Again.</em>
+            </h2>
+          </div>
+          <div class="col-lg-5 d-flex justify-content-lg-end align-items-center gap-3 rw-reveal">
+            <span id="rwRentCount" class="small fw-semibold" style="color: var(--rw-text-muted);"></span>
+            <div class="rw-view-toggle" role="group" aria-label="Toggle product view">
+              <button type="button" class="rw-view-btn is-active" id="rwRentGridBtn" aria-label="Grid view">
+                <i class="bi bi-grid-3x3-gap"></i>
+              </button>
+              <button type="button" class="rw-view-btn" id="rwRentListBtn" aria-label="List view">
+                <i class="bi bi-list-ul"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Functional Filter Bar -->
+        <div class="rw-filter-bar rw-reveal">
+          <div class="row g-2 g-md-3 align-items-center">
+            <div class="col-12 col-md-4 col-lg-3">
+              <label for="rwRentSearch" class="visually-hidden">Search rentals</label>
+              <input type="search" id="rwRentSearch" class="form-control rw-filter-control"
+                placeholder="Search rental pieces..." />
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <label for="rwRentGender" class="visually-hidden">Style</label>
+              <select id="rwRentGender" class="form-select rw-filter-control">
+                <option value="all">All Styles</option>
+                <option value="Women's Wear">Women's Wear</option>
+                <option value="Men's Wear">Men's Wear</option>
+                <option value="Unisex">Unisex</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-4 col-lg-2">
+              <label for="rwRentCategory" class="visually-hidden">Category</label>
+              <select id="rwRentCategory" class="form-select rw-filter-control">
+                <option value="all">All Categories</option>
+                <option value="Women's Wear">Women's Wear</option>
+                <option value="Men's Wear">Men's Wear</option>
+                <option value="Ethnic Wear">Ethnic Wear</option>
+                <option value="Casual Wear">Casual Wear</option>
+                <option value="Occasion Wear">Occasion Wear</option>
+                <option value="Accessories">Accessories</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2">
+              <label for="rwRentOccasion" class="visually-hidden">Occasion</label>
+              <select id="rwRentOccasion" class="form-select rw-filter-control">
+                <option value="all">All Occasions</option>
+                <option value="weddings">Weddings &amp; Celebrations</option>
+                <option value="office">Office &amp; Business</option>
+                <option value="parties">Parties &amp; Evening</option>
+                <option value="everyday">Everyday Essentials</option>
+                <option value="vacations">Vacations &amp; Getaways</option>
+                <option value="festive">Festive &amp; Traditional</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-3 col-lg-1">
+              <label for="rwRentSize" class="visually-hidden">Size</label>
+              <select id="rwRentSize" class="form-select rw-filter-control">
+                <option value="all">Size</option>
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="Free Size">Free</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-6 col-lg-2">
+              <label for="rwRentSort" class="visually-hidden">Sort</label>
+              <select id="rwRentSort" class="form-select rw-filter-control">
+                <option value="recommended">Recommended</option>
+                <option value="newest">Newest</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+
+            <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2 mt-1 border-top"
+              style="border-color: var(--rw-border-subtle) !important;">
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <div class="d-flex align-items-center gap-2">
+                  <label for="rwRentDuration" class="small fw-semibold mb-0">Duration:</label>
+                  <select id="rwRentDuration" class="form-select form-select-sm rw-filter-control"
+                    style="min-height: 36px;">
+                    <option value="0">Any</option>
+                    <option value="3">3 Days</option>
+                    <option value="5">5 Days</option>
+                    <option value="7">7 Days</option>
+                    <option value="10">10 Days</option>
+                    <option value="15">15 Days</option>
+                  </select>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <label for="rwRentPriceRange" class="small fw-semibold text-nowrap mb-0">Max Base Rate:</label>
+                  <input type="range" id="rwRentPriceRange" class="form-range" min="400" max="2500" step="100"
+                    value="2500" style="width: 130px;" />
+                  <span id="rwRentPriceVal" class="small fw-bold">â‚¹2,500</span>
+                </div>
+              </div>
+              <button type="button" id="rwRentClear" class="btn btn-sm btn-link text-decoration-none p-0"
+                style="color: var(--rw-accent-primary); font-weight: 600;">
+                <i class="bi bi-arrow-counterclockwise me-1"></i> Clear All Filters
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="rw-active-filters" id="rwRentActivePills"></div>
+
+        <!-- Rental Product Grid -->
+        <div class="row g-4 rw-col-grid" id="rwRentGrid"></div>
+
+        <div class="text-center mt-5">
+          <button type="button" class="rw-btn rw-btn--secondary" id="rwRentLoadMore">
+            <span>Load More Pieces</span>
+            <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: RENTAL DURATION EXPERIENCE
+         =================================================================== -->
+    <section class="rw-section rw-section--beige" aria-labelledby="durationHeading">
+      <div class="container">
+        <div class="rw-duration-card rw-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <span class="rw-eyebrow">Transparent Pricing</span>
+              <h2 id="durationHeading" class="rw-section-title">
+                Wear It Your Way. <em>Choose Your Time.</em>
+              </h2>
+              <p class="rw-lead mb-3">
+                Select a piece and preview how its rental price scales across 3 to 15 days. Selecting a duration updates
+                your estimateâ€”no booking is finalized until checkout.
+              </p>
+
+              <label for="rwDurGarmentSelect" class="small fw-semibold d-block mb-2">Preview Garment</label>
+              <select id="rwDurGarmentSelect" class="form-select rw-filter-control mb-3"></select>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="rw-duration-timeline" id="rwDurationTimeline" role="group"
+                aria-label="Rental duration options">
+                <span class="rw-duration-indicator" id="rwDurationIndicator" aria-hidden="true"></span>
+                <button type="button" class="rw-duration-btn is-active">3 Days</button>
+                <button type="button" class="rw-duration-btn">5 Days</button>
+                <button type="button" class="rw-duration-btn">7 Days</button>
+                <button type="button" class="rw-duration-btn">10 Days</button>
+                <button type="button" class="rw-duration-btn">15 Days</button>
+              </div>
+
+              <div class="p-4 rounded-4"
+                style="background: var(--rw-bg-primary); border: 1px solid var(--rw-border-subtle);">
+                <div class="d-flex justify-content-between align-items-baseline mb-2">
+                  <span class="rw-price-box__label">Estimated Rental Rate</span>
+                  <span id="rwDurPriceOut" class="h2 mb-0 font-display fw-bold"
+                    style="color: var(--rw-text-heading);">â‚¹1,250</span>
+                </div>
+                <div id="rwDurSummaryOut" class="fw-semibold small mb-1" style="color: var(--rw-accent-primary);"></div>
+                <p id="rwDurNoteOut" class="small mb-0" style="color: var(--rw-text-muted);"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 6: HOW RENTAL WORKS
+         =================================================================== -->
+    <section id="how-rental-works" class="rw-section rw-section--cream" aria-labelledby="howRentHeading">
+      <div class="container">
+        <div class="text-center mb-5 rw-reveal">
+          <span class="rw-eyebrow justify-content-center">4 Simple Steps</span>
+          <h2 id="howRentHeading" class="rw-section-title">
+            A Simpler Way to Experience <em>More Fashion.</em>
+          </h2>
+        </div>
+
+        <div class="rw-rent-steps-wrap">
+          <div class="rw-rent-steps-line" id="rwRentStepsLine" aria-hidden="true">
+            <div class="rw-rent-steps-line__fill"></div>
+          </div>
+
+          <div class="row g-4 rw-rent-steps-row">
+            <div class="col-lg-3 rw-reveal">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">01</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Discover</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Browse outfits and find your preferred style across occasions and categories.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 rw-reveal" style="--rw-delay: 100ms;">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">02</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Select</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Choose the item, size, and rental duration that fits your schedule.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 rw-reveal" style="--rw-delay: 200ms;">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">03</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Enjoy</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Receive your selected outfit and wear it for your chosen occasion.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 rw-reveal" style="--rw-delay: 300ms;">
+              <div class="rw-rent-step">
+                <div class="rw-rent-step__badge">
+                  <span class="rw-rent-step__num">04</span>
+                </div>
+                <div>
+                  <h3 class="h5 mb-2">Return</h3>
+                  <p class="small mb-0" style="color: var(--rw-text-muted);">
+                    Follow the provided return instructions after your rental period ends.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 7: RENTAL BENEFITS
+         =================================================================== -->
+    <section class="rw-section rw-section--beige" aria-labelledby="benefitsHeading">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-5 rw-reveal-scale">
+            <div class="rw-intro__arch rw-img-fallback">
+              <img src="../assets/images/runway/ethnic/look-01-model.jpg"
+                alt="Woman styled in a woven silk saree for an occasion" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="col-lg-7 rw-reveal" style="--rw-delay: 120ms;">
+            <span class="rw-eyebrow">Why Rent With ReWear</span>
+            <h2 id="benefitsHeading" class="rw-section-title">
+              More Freedom. More Outfits. <em>Less Commitment.</em>
+            </h2>
+
+            <div class="d-grid gap-3 mt-4">
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Explore different styles without permanently buying every outfit.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Find clothing curated specifically for special occasions and milestone moments.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Choose flexible rental durations that suit your actual schedule.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Make more use of quality garments already in circulation.</span>
+              </div>
+              <div class="rw-benefit-item">
+                <span class="rw-benefit-dot" aria-hidden="true"></span>
+                <span>Discover silhouettes and categories beyond your everyday wardrobe.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 8: RENTAL QUESTIONS / FAQ
+         =================================================================== -->
+    <section id="guidelines" class="rw-section rw-section--cream" aria-labelledby="faqHeading">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="text-center mb-5 rw-reveal">
+              <span class="rw-eyebrow justify-content-center">Rental Guidelines &amp; FAQs</span>
+              <h2 id="faqHeading" class="rw-section-title">
+                A Few Things Worth <em>Knowing.</em>
+              </h2>
+            </div>
+
+            <div class="accordion accordion-flush" id="rwRentFaqAccordion"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 9: FINAL CTA (Exact Home 1 Background Image)
+         =================================================================== -->
+    <section class="rw-final-cta" aria-labelledby="rentCtaHeading">
+      <img src="https://i.pinimg.com/736x/77/dd/eb/77ddeb65e0089c19e2d5d1287e7a5818.jpg"
+        alt="Man and woman dressed in contemporary neutral outfits" class="rw-final-cta__bg" loading="lazy" />
+      <div class="rw-final-cta__overlay" aria-hidden="true"></div>
+
+      <div class="rw-final-cta__content">
+        <span class="rw-final-cta__label">Wear More. Waste Less.</span>
+        <h2 id="rentCtaHeading" class="rw-final-cta__heading">
+          Your Next Look Is Just a Rental Away.
+        </h2>
+        <p class="rw-final-cta__text">
+          Discover something different, wear it with confidence, and let your wardrobe keep moving.
+        </p>
+        <a href="#rental-collection" class="rw-btn rw-btn--light">
+          <span>Explore Rental Collection</span>
+          <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-up"></i></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Cart Drawer & Book Now Modal injected by assets/js/cart.js -->
+
+  <!-- Rental Quick View Modal -->
+  <div class="modal fade" id="rwRentQuickModal" tabindex="-1" aria-labelledby="rwRentModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 rounded-4 overflow-hidden"
+        style="background: var(--rw-bg-primary); color: var(--rw-text-primary);">
+        <div class="row g-0">
+          <div class="col-md-5" style="background: var(--rw-bg-secondary);">
+            <img id="rwRentModalImg" src="" alt="" class="w-100 h-100 object-fit-cover" style="min-height: 320px;" />
+          </div>
+          <div class="col-md-7 p-4 p-lg-5 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span id="rwRentModalCat" class="rw-col-card__meta mb-0"></span>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <h3 id="rwRentModalTitle" class="h3 mb-2"></h3>
+              <p id="rwRentModalNote" class="small mb-3" style="color: var(--rw-text-muted);"></p>
+
+              <div class="mb-3">
+                <span class="d-block small fw-semibold mb-1">Size</span>
+                <div id="rwRentModalSizes" class="rw-wardrobe-chip-group"></div>
+              </div>
+
+              <div class="mb-3">
+                <span class="d-block small fw-semibold mb-1">Duration</span>
+                <div id="rwRentModalDurs" class="rw-wardrobe-chip-group"></div>
+              </div>
+
+              <div class="row g-2 p-3 rounded-3 mb-4"
+                style="background: var(--rw-bg-elevated); border: 1px solid var(--rw-border-subtle);">
+                <div class="col-7">
+                  <span class="rw-price-box__label">Rental Rate</span>
+                  <span id="rwRentModalPrice" class="rw-price-box__value"></span>
+                </div>
+                <div class="col-5">
+                  <span class="rw-price-box__label">Retail Ref.</span>
+                  <span id="rwRentModalRetail" class="rw-rent-retail-strike"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="rw-btn rw-btn--primary flex-grow-1 justify-content-between"
+                id="rwRentModalAddBtn">
+                <span>Add to Cart</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-bag-plus"></i></span>
+              </button>
+              <button type="button" class="rw-btn rw-btn--outline flex-grow-1 justify-content-between"
+                id="rwRentModalBookBtn">
+                <span>Book Now</span>
+                <span class="rw-btn__icon" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Footer Component -->
+  <div id="rewear-footer" data-root="../"></div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ReWear Reusable Components & Rental Scripts -->
+  <script src="../components/navbar.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../components/footer.js"></script>
+  <script src="../assets/js/animations.js"></script>
+  <script src="../assets/js/fabric-animations.js"></script>
+  <script src="../assets/js/rent-data.js"></script>
+  <script src="../assets/js/rental-wardrobe.js"></script>
+  <script src="../assets/js/rent.js"></script>
+</body>
+
+</html>

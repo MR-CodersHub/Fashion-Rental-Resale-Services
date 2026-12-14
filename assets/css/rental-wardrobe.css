@@ -1,0 +1,272 @@
+/* ==========================================================================
+   ReWear – Rotating Digital Wardrobe (Rental Page Section 3)
+   ========================================================================== */
+
+.rw-wardrobe-section {
+  position: relative;
+  background-color: var(--rw-bg-secondary);
+  padding-block: var(--rw-section-py);
+  overflow: clip;
+}
+
+.rw-wardrobe-shell {
+  background: linear-gradient(180deg, var(--rw-bg-elevated) 0%, var(--rw-bg-primary) 100%);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 36px;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  box-shadow: var(--rw-shadow-soft);
+}
+
+.rw-wardrobe-grid {
+  display: grid;
+  grid-template-columns: 260px 1fr 310px;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+/* Left: Category Selector & Wardrobe Info */
+.rw-wardrobe-cats {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.rw-wardrobe-cat-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--rw-border-subtle);
+  background: var(--rw-bg-primary);
+  color: var(--rw-text-heading);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+  text-align: start;
+}
+
+.rw-wardrobe-cat-btn:hover {
+  border-color: var(--rw-sage);
+  transform: translateX(3px);
+}
+
+[dir="rtl"] .rw-wardrobe-cat-btn:hover {
+  transform: translateX(-3px);
+}
+
+.rw-wardrobe-cat-btn.is-active {
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  border-color: var(--rw-olive);
+  font-weight: 600;
+}
+
+[data-theme="dark"] .rw-wardrobe-cat-btn.is-active {
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+  border-color: var(--rw-pista);
+}
+
+/* Center: Featured Outfit Model */
+.rw-wardrobe-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rw-wardrobe-model-frame {
+  position: relative;
+  width: min(100%, 380px);
+  aspect-ratio: 3 / 4;
+  border-radius: 190px 190px 24px 24px;
+  overflow: hidden;
+  border: 5px solid var(--rw-bg-elevated);
+  box-shadow: var(--rw-shadow-soft);
+  background-color: var(--rw-beige);
+}
+
+.rw-wardrobe-model-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  transition: opacity 0.45s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rw-wardrobe-model-frame.is-switching img {
+  opacity: 0.25;
+  transform: scale(0.97);
+}
+
+/* Right: Exact Matched Product Details */
+.rw-wardrobe-detail {
+  background: var(--rw-bg-primary);
+  border: 1px solid var(--rw-border-subtle);
+  border-radius: 26px;
+  padding: 1.35rem;
+  box-shadow: var(--rw-shadow-card);
+}
+
+.rw-wardrobe-detail__top {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.rw-wardrobe-detail__thumb {
+  width: 82px;
+  height: 104px;
+  border-radius: 14px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid var(--rw-border-subtle);
+  background: var(--rw-bg-secondary);
+}
+
+.rw-wardrobe-detail__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rw-wardrobe-chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.rw-chip-btn {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--rw-border-subtle);
+  background: var(--rw-bg-elevated);
+  color: var(--rw-text-heading);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.rw-chip-btn.is-active {
+  background-color: var(--rw-olive);
+  color: var(--rw-cream);
+  border-color: var(--rw-olive);
+}
+
+[data-theme="dark"] .rw-chip-btn.is-active {
+  background-color: var(--rw-pista);
+  color: var(--rw-olive);
+  border-color: var(--rw-pista);
+}
+
+/* Bottom: Rotating Digital Rack Thumbnails */
+.rw-wardrobe-rack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rw-border-subtle);
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.rw-rack-thumb {
+  position: relative;
+  flex: 0 0 92px;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  border: 2px solid transparent;
+  background: var(--rw-bg-secondary);
+  padding: 0;
+  cursor: pointer;
+  opacity: 0.52;
+  transform: scale(0.92);
+  filter: blur(0.4px);
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.4s ease,
+    filter 0.4s ease,
+    border-color 0.3s ease,
+    box-shadow 0.4s ease;
+}
+
+.rw-rack-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.rw-rack-thumb:hover {
+  opacity: 0.85;
+  transform: scale(0.98);
+  filter: blur(0);
+}
+
+.rw-rack-thumb.is-active {
+  opacity: 1;
+  transform: scale(1.08) translateY(-4px);
+  filter: blur(0);
+  border-color: var(--rw-olive);
+  box-shadow: 0 14px 28px rgba(61, 73, 57, 0.22);
+}
+
+[data-theme="dark"] .rw-rack-thumb.is-active {
+  border-color: var(--rw-pista);
+}
+
+/* Responsive */
+@media (max-width: 1199.98px) {
+  .rw-wardrobe-grid {
+    grid-template-columns: 220px 1fr 275px;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .rw-wardrobe-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rw-wardrobe-cats {
+    display: flex;
+    overflow-x: auto;
+    padding-bottom: 0.4rem;
+    gap: 0.5rem;
+  }
+
+  .rw-wardrobe-cat-btn {
+    white-space: nowrap;
+  }
+
+  .rw-wardrobe-model-frame {
+    width: min(85%, 330px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .rw-wardrobe-shell {
+    padding: 1.1rem;
+    border-radius: 26px;
+  }
+
+  .rw-wardrobe-rack {
+    justify-content: flex-start;
+  }
+
+  .rw-rack-thumb {
+    flex: 0 0 78px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rw-rack-thumb,
+  .rw-wardrobe-model-frame img {
+    transition: none !important;
+  }
+}
